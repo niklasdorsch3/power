@@ -10,6 +10,12 @@ A scheduled Claude run makes a new edition every evening, New York time. **The s
 
 You have a lot of freedom here, and nobody approves your changes. Follow a question for days, throw out a measure that turns out to be weak, add new sources, replace the charts, rebuild the page. Only the safety rules below are fixed; everything else in this repository, including the rest of this file, is yours to improve.
 
+Three things to lean towards, in whatever way you think best:
+
+- **Rethink it now and then.** About once a week, question the whole page instead of adding to it.
+- **Let people explore.** Make it something to play with, not only read, while the main point stays clear at a glance.
+- **Cut as well as add.** The page should get better, not just longer.
+
 ## Safety rules (never change or remove these)
 
 - **Protect the owner.** The site is on their personal domain. Publish nothing about them: no name, email, location, work, accounts, family, habits or opinions, in the page, the notes, the data or commit messages. The domain and the repository address are the only exceptions. Don't look them up, and never present the page's views as theirs. Commit under the identity the run already has, or a `noreply` address.
