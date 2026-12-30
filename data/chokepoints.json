@@ -1,0 +1,44 @@
+{
+ "about": "Things others cannot easily do without, and how much of each one company or country holds. Typed in by hand from the sources named. Each has the newest figure and one about a year earlier.",
+ "checked": "2026-12-30",
+ "items": [
+  {
+   "thing": "Making chips that other firms design",
+   "measure": "Share of sales among the ten largest chip foundries, July to September 2026",
+   "parts": [{"name": "TSMC", "share": 74}],
+   "before": 71,
+   "before_label": "a year earlier",
+   "sources": [
+    {"name": "TrendForce 2026", "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html"},
+    {"name": "TrendForce 2025", "url": "https://www.trendforce.com/presscenter/news/20251212-12834.html"}
+   ]
+  },
+  {
+   "thing": "Searching the web",
+   "measure": "Share of searches worldwide, November 2026",
+   "parts": [{"name": "Google", "share": 91}],
+   "before": 90,
+   "before_label": "a year earlier",
+   "sources": [{"name": "StatCounter", "url": "https://gs.statcounter.com/search-engine-market-share"}]
+  },
+  {
+   "thing": "Refining rare earths, which magnets need",
+   "measure": "Share of world refining, 2025",
+   "parts": [{"name": "China", "share": 85}],
+   "before": 90,
+   "before_label": "in 2024",
+   "sources": [{"name": "International Energy Agency", "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf"}]
+  },
+  {
+   "thing": "Renting out computing power (the cloud)",
+   "measure": "Share of what organisations spent, July to September 2026",
+   "parts": [{"name": "Amazon", "share": 26}, {"name": "Microsoft", "share": 19}, {"name": "Google", "share": 16}],
+   "before": 62,
+   "before_label": "a year earlier",
+   "sources": [
+    {"name": "Synergy Research 2026", "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion"},
+    {"name": "Synergy Research 2025", "url": "https://www.srgresearch.com/articles/cloud-market-share-trends-big-three-together-hold-63-while-oracle-and-the-neoclouds-inch-higher"}
+   ]
+  }
+ ]
+}

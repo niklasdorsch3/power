@@ -1,136 +1,136 @@
 {
  "companies": {
-  "top10_value_bn": 27489.0,
-  "all_value_bn": 146514.5,
-  "top10_share_pct": 18.76,
+  "top10_value_bn": 27453.5,
+  "all_value_bn": 146447.5,
+  "top10_share_pct": 18.75,
   "count": 11084,
-  "top10_change_bn": -350.3,
-  "top10_change_pct": -1.26,
+  "top10_change_bn": -388.5,
+  "top10_change_pct": -1.4,
   "priced": 10,
   "top10": [
    {
     "name": "Apple",
     "symbol": "AAPL",
-    "value_bn": 4920.8,
+    "value_bn": 4921.0,
     "country": "United States",
-    "change_pct": -1.37,
-    "change_bn": -68.4
+    "change_pct": -1.39,
+    "change_bn": -69.4
    },
    {
     "name": "Microsoft",
     "symbol": "MSFT",
-    "value_bn": 3421.8,
+    "value_bn": 3420.2,
     "country": "United States",
-    "change_pct": -0.21,
-    "change_bn": -7.2
+    "change_pct": -0.28,
+    "change_bn": -9.6
    },
    {
     "name": "Alphabet (Google)",
     "symbol": "GOOG",
-    "value_bn": 3412.9,
+    "value_bn": 3407.4,
     "country": "United States",
-    "change_pct": -1.46,
-    "change_bn": -50.6
+    "change_pct": -1.63,
+    "change_bn": -56.5
    },
    {
     "name": "NVIDIA",
     "symbol": "NVDA",
-    "value_bn": 3279.2,
+    "value_bn": 3275.8,
     "country": "United States",
-    "change_pct": -2.46,
-    "change_bn": -82.7
+    "change_pct": -2.57,
+    "change_bn": -86.4
    },
    {
     "name": "Amazon",
     "symbol": "AMZN",
-    "value_bn": 2932.6,
+    "value_bn": 2930.6,
     "country": "United States",
-    "change_pct": -1.01,
-    "change_bn": -29.9
+    "change_pct": -1.07,
+    "change_bn": -31.7
    },
    {
     "name": "Anthropic",
     "symbol": "ANT",
-    "value_bn": 2030.3,
+    "value_bn": 2023.0,
     "country": "United States",
-    "change_pct": 1.05,
-    "change_bn": 21.1
+    "change_pct": 0.69,
+    "change_bn": 13.9
    },
    {
     "name": "SpaceX",
     "symbol": "SPCX",
-    "value_bn": 2030.2,
+    "value_bn": 2022.5,
     "country": "United States",
-    "change_pct": -3.22,
-    "change_bn": -67.5
+    "change_pct": -3.59,
+    "change_bn": -75.3
    },
    {
     "name": "Broadcom",
     "symbol": "AVGO",
-    "value_bn": 1889.6,
+    "value_bn": 1885.5,
     "country": "United States",
-    "change_pct": -0.75,
-    "change_bn": -14.3
+    "change_pct": -0.98,
+    "change_bn": -18.7
    },
    {
     "name": "Meta Platforms (Facebook)",
     "symbol": "META",
-    "value_bn": 1797.9,
+    "value_bn": 1795.2,
     "country": "United States",
-    "change_pct": -2.59,
-    "change_bn": -47.8
+    "change_pct": -2.73,
+    "change_bn": -50.4
    },
    {
     "name": "TSMC",
     "symbol": "TSM",
-    "value_bn": 1773.7,
+    "value_bn": 1772.3,
     "country": "Taiwan",
-    "change_pct": -0.17,
-    "change_bn": -3.0
+    "change_pct": -0.25,
+    "change_bn": -4.4
    }
   ]
  },
  "billionaires": {
   "count": 3339,
-  "total_bn": 19986.7,
-  "change_bn": -53.8,
-  "top10_bn": 2823.6,
-  "top10_change_bn": -41.6,
+  "total_bn": 19984.3,
+  "change_bn": -56.2,
+  "top10_bn": 2821.1,
+  "top10_change_bn": -44.1,
   "top10": [
    {
     "name": "Elon Musk",
-    "worth_bn": 940.3,
-    "change_bn": -21.7
+    "worth_bn": 938.2,
+    "change_bn": -23.8
    },
    {
     "name": "Jeff Bezos",
-    "worth_bn": 388.6,
-    "change_bn": -2.3
+    "worth_bn": 388.3,
+    "change_bn": -2.6
    },
    {
     "name": "Mark Zuckerberg",
-    "worth_bn": 241.4,
-    "change_bn": -6.2
+    "worth_bn": 241.2,
+    "change_bn": -6.4
    },
    {
     "name": "Larry Page",
     "worth_bn": 232.9,
-    "change_bn": -3.4
+    "change_bn": -3.5
    },
    {
     "name": "Sergey Brin",
     "worth_bn": 214.4,
-    "change_bn": -3.1
+    "change_bn": -3.2
    },
    {
     "name": "Michael Dell",
-    "worth_bn": 214.0,
-    "change_bn": -0.4
+    "worth_bn": 214.1,
+    "change_bn": -0.3
    },
    {
     "name": "Larry Ellison",
-    "worth_bn": 153.1,
-    "change_bn": -2.5
+    "worth_bn": 153.0,
+    "change_bn": -2.6
    },
    {
     "name": "Amancio Ortega",
@@ -138,14 +138,14 @@
     "change_bn": -0.2
    },
    {
+    "name": "Rob Walton & family",
+    "worth_bn": 146.1,
+    "change_bn": -1.2
+   },
+   {
     "name": "Steve Ballmer",
     "worth_bn": 146.1,
     "change_bn": -0.4
-   },
-   {
-    "name": "Rob Walton & family",
-    "worth_bn": 146.0,
-    "change_bn": -1.3
    }
   ]
  },
@@ -239,18 +239,18 @@
   ]
  },
  "sp500": {
-  "price": 7331.44,
+  "price": 7325.81,
   "previous": 7393.4,
-  "change_pct": -0.84,
-  "as_of": "2026-12-30T18:40:19+00:00"
+  "change_pct": -0.91,
+  "as_of": "2026-12-30T18:48:16+00:00"
  },
  "world_stocks": {
-  "price": 149.05,
+  "price": 148.96,
   "previous": 150.06,
-  "change_pct": -0.67,
-  "as_of": "2026-12-30T18:40:08+00:00"
+  "change_pct": -0.73,
+  "as_of": "2026-12-30T18:48:12+00:00"
  },
  "date": "2026-12-30",
- "collected_at": "2026-12-30T18:40:20+00:00",
+ "collected_at": "2026-12-30T18:48:17+00:00",
  "failed": {}
 }

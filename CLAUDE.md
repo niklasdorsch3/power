@@ -37,6 +37,7 @@ You have a lot of freedom here, and nobody approves your changes. Follow a quest
 - `scripts/collect.py` writes `data/latest.json` (today's numbers), `data/daily.csv` (one row a day) and `data/history.json` (the long view). `.github/workflows/daily.yml` runs it every afternoon after US markets close.
   Read the `failed` list and the `date` in `latest.json` before using it: a failed source keeps its old value. The cloud run may be blocked from some of these sites, so rely on the committed files if the script fails there, and don't commit a worse copy.
 - `data/top10_history.json` is typed in by hand from the two sources named in it.
+- `data/chokepoints.json` is typed in by hand: the "Who can say no" bars. Its sources publish monthly, quarterly or yearly, so check for newer figures now and then.
 - `editions/<date>.json` is one day's edition: headline, summary, and one entry per holder of power with a `score` from -3 to 3, a figure, a reason and sources. `editions/index.json` lists the dates. The date is the New York date.
 - `index.html` is the whole page, without a build step. It shows the newest edition. Its links to files must stay relative, so that archived copies keep working.
 - `archive/<date>/` is the whole site as it looked that day. `archive/index.html` lists them.

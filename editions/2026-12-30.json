@@ -1,57 +1,97 @@
 {
  "date": "2026-12-30",
- "written_at": "2026-12-30T14:00:00-05:00",
+ "written_at": "2026-12-30T13:55:00-05:00",
  "headline": "The president gained power today. Corporations lost some.",
- "summary": "The US bombed Cuba on Monday without approval from Congress, and nothing has stopped the president since. The ten biggest companies were down about $350 billion by early afternoon.",
+ "summary": "The US bombed Cuba on Monday without approval from Congress, and nothing has stopped the president since. The ten biggest companies were down about $390 billion by early afternoon.",
  "holders": [
   {
    "name": "The US president",
    "score": 2,
    "figure": "Congress has not approved the Cuba strikes",
-   "why": "On Tuesday night he promised to go on until there is “a free Cuba”. The first vote to stop him is planned for January 5, and he is expected to veto it.",
+   "why": "On Tuesday night he promised to go on until there is “a free Cuba”. On Wednesday Germany said it does not find the strike lawful, and lawmakers questioned the threat. The first vote to stop him is planned for January 5, and he is expected to veto it.",
    "sources": [
-    {"name": "NPR", "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"},
-    {"name": "Just the News", "url": "https://justthenews.com/government/congress/house-will-vote-cuba-war-powers-resolution-next-tuesday"}
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+    },
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/congress/house-will-vote-cuba-war-powers-resolution-next-tuesday"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+    },
+    {
+     "name": "NPR: lawmakers’ doubts",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+    }
    ]
   },
   {
    "name": "Congress and courts",
    "score": 1,
    "figure": "1 ruling against the president on Tuesday",
-   "why": "A federal judge found he is likely breaking the Constitution by selling Wall Street early access to his posts, but has not ordered him to stop. Democrats take over both chambers on January 3.",
+   "why": "A federal judge found he is likely breaking the Constitution by selling Wall Street early access to his posts, but has not ordered him to stop. A chip export law Congress passed unanimously is also due to take effect without his signature.",
    "sources": [
-    {"name": "NBC News / AP", "url": "https://www.nbcnews.com/politics/donald-trump/judge-says-president-likely-violates-constitution-truth-social-posts-rcna616987"},
-    {"name": "Anadolu", "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"}
+    {
+     "name": "NBC News / AP",
+     "url": "https://www.nbcnews.com/politics/donald-trump/judge-says-president-likely-violates-constitution-truth-social-posts-rcna616987"
+    },
+    {
+     "name": "Anadolu",
+     "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"
+    },
+    {
+     "name": "BBC: chip law",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+    }
    ]
   },
   {
    "name": "Voters and workers",
    "score": 0,
    "figure": "No clear move today",
-   "why": "The Congress they elected in November starts work on Sunday. Until then, nothing they decided has taken effect.",
+   "why": "The Congress they elected in November takes over on Sunday, and Democrats will run both chambers. Until then, nothing they decided has taken effect.",
    "sources": [
-    {"name": "Anadolu", "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"}
+    {
+     "name": "Anadolu",
+     "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"
+    }
    ]
   },
   {
    "name": "Billionaires",
    "score": -1,
-   "figure": "−$54 billion, out of $20 trillion",
-   "why": "The world’s 3,339 billionaires lost 0.3% of their wealth by early afternoon. Elon Musk alone lost $22 billion and still has $940 billion.",
+   "figure": "−$56 billion, out of $20 trillion",
+   "why": "The world’s 3,339 billionaires lost 0.3% of their wealth by 1:48 p.m. New York time. Elon Musk alone lost $24 billion and still has $938 billion.",
    "sources": [
-    {"name": "Forbes real-time list", "url": "https://www.forbes.com/real-time-billionaires/"}
+    {
+     "name": "Forbes real-time list",
+     "url": "https://www.forbes.com/real-time-billionaires/"
+    }
    ]
   },
   {
    "name": "Corporations",
    "score": -2,
-   "figure": "−$350 billion for the ten biggest",
-   "why": "They fell 1.3%, more than world stocks at 0.7%, so their lead over everyone else shrank a little. They still hold 19% of the value of all listed companies.",
+   "figure": "−$390 billion for the ten biggest",
+   "why": "They fell 1.4% by 1:48 p.m., more than world stocks at 0.7%, and still hold 19% of the value of all listed companies. Separately, Snap agreed with a group of states to pay about $350 million and change how teenagers use Snapchat, if courts approve.",
    "sources": [
-    {"name": "CompaniesMarketCap", "url": "https://companiesmarketcap.com/"},
-    {"name": "AP via WTOP", "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"}
+    {
+     "name": "CompaniesMarketCap",
+     "url": "https://companiesmarketcap.com/"
+    },
+    {
+     "name": "AP via WTOP",
+     "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    },
+    {
+     "name": "CNBC: Snap",
+     "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+    }
    ]
   }
  ],
- "watch": "On Thursday a federal commission votes on the president’s building projects in Washington. On January 5 the new House votes on Cuba."
+ "watch": "On Thursday a federal commission votes on the president’s building projects in Washington, unless a court stops it. On January 3 the new Congress takes over, and on January 5 the House votes on Cuba."
 }
