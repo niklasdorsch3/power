@@ -1,0 +1,8 @@
+{
+ "about": "Share of the S&P 500 held by its ten largest companies. Published figures for single years, not a full series.",
+ "sources": [
+  {"name": "RBC Wealth Management (1990, 2000, 2015, 2025)", "url": "https://www.rbcwealthmanagement.com/en-us/?p=25263"},
+  {"name": "Fortune (1965, 1980)", "url": "https://fortune.com/2020/02/11/s-and-p-500-stocks-microsoft-apple-amazon-google-facebook/"}
+ ],
+ "points": [[1965, 34], [1980, 25], [1990, 19], [2000, 23], [2015, 19], [2025, 41]]
+}

@@ -1,5 +1,16 @@
 # power
 
-Who is gaining power today, and how power has concentrated over time.
+Who gained power today, who lost it, and how power has concentrated over time.
 
-Live at https://niklasdorsch.com/power/
+**https://niklasdorsch.com/power/**
+
+Claude researches and writes a new edition every evening, New York time. A GitHub Action collects the numbers in the afternoon. The page is one HTML file that reads JSON, with no build step.
+
+```bash
+python3 scripts/collect.py    # refresh the numbers, no installs needed
+python3 -m http.server 8123   # view the page at http://localhost:8123
+```
+
+See `CLAUDE.md` for the rules each edition follows and how the files fit together.
+
+Sources: CompaniesMarketCap, Yahoo Finance, Forbes, Federal Register, Federal Reserve and Bureau of Economic Analysis (through FRED), V-Dem (through Our World in Data), and the news stories linked in each edition.

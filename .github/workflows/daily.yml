@@ -1,0 +1,48 @@
+name: Daily numbers
+
+on:
+  schedule:
+    - cron: "40 21 * * *"  # after US markets close, before the evening edition
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: daily
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the numbers
+        run: python3 scripts/collect.py
+      - name: Save them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Numbers for $(TZ=America/New_York date +%F)"
+          git pull --rebase
+          git push
+      - name: Tell Niklas if something needs him
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open_issue() {  # title, file with the text; does nothing if that issue is already open
+            if [ -z "$(gh issue list --state open --json title --jq ".[] | select(.title == \"$1\") | .title")" ]; then
+              gh issue create --title "$1" --body-file "$2" --assignee niklasdorsch3
+            fi
+          }
+          if [ -s NEEDS_NIKLAS.md ]; then
+            open_issue "The power page needs you" NEEDS_NIKLAS.md
+          fi
+          latest=$(jq -r 'max' editions/index.json)
+          if [[ "$latest" < "$(TZ=America/New_York date -d '2 days ago' +%F)" ]]; then
+            echo "The last edition is from $latest. The daily run may have stopped: https://claude.ai/code/routines/trig_0131z5BZQbnAevzyZTaeFXD1" > /tmp/stale.md
+            open_issue "The power page has stopped updating" /tmp/stale.md
+          fi
