@@ -28,18 +28,18 @@ jobs:
           git commit -m "Numbers for $(TZ=America/New_York date +%F)"
           git pull --rebase
           git push
-      - name: Tell Niklas if something needs him
+      - name: Tell the owner if something needs them
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           open_issue() {  # title, file with the text; does nothing if that issue is already open
             if [ -z "$(gh issue list --state open --json title --jq ".[] | select(.title == \"$1\") | .title")" ]; then
-              gh issue create --title "$1" --body-file "$2" --assignee niklasdorsch3
+              gh issue create --title "$1" --body-file "$2" --assignee "$GITHUB_REPOSITORY_OWNER"
             fi
           }
-          if [ -s NEEDS_NIKLAS.md ]; then
-            open_issue "The power page needs you" NEEDS_NIKLAS.md
+          if [ -s NEEDS_OWNER.md ]; then
+            open_issue "The power page needs you" NEEDS_OWNER.md
           fi
           latest=$(jq -r 'max' editions/index.json)
           if [[ "$latest" < "$(TZ=America/New_York date -d '2 days ago' +%F)" ]]; then
