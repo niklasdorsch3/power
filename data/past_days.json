@@ -1,0 +1,325 @@
+{
+ "about": "Famous days scored the way today is scored. Claude wrote these with hindsight; the scores are judgement. Typed in by hand.",
+ "days": [
+  {
+   "date": "1215-06-15",
+   "label": "1215",
+   "headline": "Barons made a king sign limits on himself.",
+   "next": "Ten weeks later the Pope struck it down and England fell into civil war. It was reissued several times after King John died.",
+   "sources": [
+    {
+     "name": "US National Archives",
+     "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": -2,
+     "why": "Faced with 40 rebel barons, King John sealed Magna Carta to avoid war."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": 1,
+     "why": "It said no free man would be punished except by his peers or the law of the land."
+    },
+    {
+     "name": "Ordinary people",
+     "score": 0,
+     "why": "The people who made the deal hardly had common folk in mind."
+    },
+    {
+     "name": "The very rich",
+     "score": 2,
+     "why": "The barons wrote it to protect their own rights and property."
+    },
+    {
+     "name": "Companies",
+     "score": null,
+     "why": "No companies as we know them."
+    }
+   ]
+  },
+  {
+   "date": "1602-03-20",
+   "label": "1602",
+   "headline": "A company was given the right to make war.",
+   "next": "The charter ran for 21 years at first. The company traded until the 1790s.",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": 0,
+     "why": "The Dutch States General lent a company powers that states usually keep."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": null,
+     "why": "Not judged."
+    },
+    {
+     "name": "Ordinary people",
+     "score": -2,
+     "why": "The company could jail, execute and colonise, and its ships carried enslaved people."
+    },
+    {
+     "name": "The very rich",
+     "score": 1,
+     "why": "Any citizen of the republic could buy its shares, if they had the money."
+    },
+    {
+     "name": "Companies",
+     "score": 3,
+     "why": "The Dutch East India Company could wage war, sign treaties, mint coins and found colonies."
+    }
+   ]
+  },
+  {
+   "date": "1789-07-14",
+   "label": "1789",
+   "headline": "A Paris crowd took a royal fortress.",
+   "next": "The king was later overthrown, and tens of thousands of people, the king among them, were executed.",
+   "sources": [
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/this-day-in-history/july-14/french-revolutionaries-storm-bastille"
+    },
+    {
+     "name": "Ohio State University",
+     "url": "https://origins.osu.edu/milestones/july-2014-storming-bastille"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": -3,
+     "why": "Louis XVI had gathered troops around Paris. The Bastille fell anyway."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": 1,
+     "why": "The Estates General had met that year for the first time in over a century."
+    },
+    {
+     "name": "Ordinary people",
+     "score": 3,
+     "why": "Crowds and mutinous troops seized the fortress, its powder and its cannons. Nearly a hundred citizens died."
+    },
+    {
+     "name": "The very rich",
+     "score": null,
+     "why": "No clear move."
+    },
+    {
+     "name": "Companies",
+     "score": null,
+     "why": "Not judged."
+    }
+   ]
+  },
+  {
+   "date": "1911-05-15",
+   "label": "1911",
+   "headline": "A court broke up the biggest oil company.",
+   "next": "Its owners got shares in every piece. John D. Rockefeller was reported to be the first billionaire by 1916, and some of the pieces grew into giants such as ExxonMobil.",
+   "sources": [
+    {
+     "name": "Library of Congress",
+     "url": "https://blogs.loc.gov/inside_adams/2020/01/rockefeller-billionaire/"
+    },
+    {
+     "name": "Yale Energy History",
+     "url": "https://energyhistory.yale.edu/antitrust-and-monopoly"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": 0,
+     "why": "No clear move."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": 3,
+     "why": "The Supreme Court ruled that Standard Oil broke the 1890 law against monopolies."
+    },
+    {
+     "name": "Ordinary people",
+     "score": 1,
+     "why": "Years of public anger at the trusts got a result."
+    },
+    {
+     "name": "The very rich",
+     "score": -1,
+     "why": "Rockefeller lost a single company, though not his stake in its parts."
+    },
+    {
+     "name": "Companies",
+     "score": -3,
+     "why": "Standard Oil, whose trust had grown to control about 90% of US refined oil, was split into 34 companies."
+    }
+   ]
+  },
+  {
+   "date": "1933-03-23",
+   "label": "1933",
+   "headline": "Germany’s parliament handed Hitler the law.",
+   "next": "The act became the cornerstone of his dictatorship.",
+   "sources": [
+    {
+     "name": "US Holocaust Memorial Museum",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/the-enabling-act"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": 3,
+     "why": "The government could now make laws, even unconstitutional ones, without parliament."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": -3,
+     "why": "Parliament voted its own power away, with 81 Communists and 26 Social Democrats kept out and detained."
+    },
+    {
+     "name": "Ordinary people",
+     "score": -3,
+     "why": "Those they had elected to oppose him were shut out by force."
+    },
+    {
+     "name": "The very rich",
+     "score": null,
+     "why": "Not judged."
+    },
+    {
+     "name": "Companies",
+     "score": null,
+     "why": "Not judged."
+    }
+   ]
+  },
+  {
+   "date": "1935-07-05",
+   "label": "1935",
+   "headline": "American workers won the right to organise.",
+   "next": "The law left out farm and government workers, airlines and railroads.",
+   "sources": [
+    {
+     "name": "US National Archives",
+     "url": "https://www.archives.gov/milestone-documents/national-labor-relations-act"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": 1,
+     "why": "President Roosevelt signed the law and got a new board to enforce it."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": 1,
+     "why": "Congress passed it after great waves of strikes."
+    },
+    {
+     "name": "Ordinary people",
+     "score": 3,
+     "why": "Private-sector employees it covered gained the right to form unions and bargain together."
+    },
+    {
+     "name": "The very rich",
+     "score": null,
+     "why": "Not judged."
+    },
+    {
+     "name": "Companies",
+     "score": -2,
+     "why": "Employers had been free to spy on, fire and blacklist union members."
+    }
+   ]
+  },
+  {
+   "date": "1974-07-24",
+   "label": "1974",
+   "headline": "Judges told a president to hand over the tapes.",
+   "next": "About two weeks later, President Nixon resigned.",
+   "sources": [
+    {
+     "name": "National Constitution Center",
+     "url": "https://constitutioncenter.org/blog/anniversary-of-united-states-v-nixon"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": -3,
+     "why": "Nixon had claimed a right to keep the recordings secret."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": 3,
+     "why": "The Supreme Court ruled 8 to 0 that he had no absolute privilege."
+    },
+    {
+     "name": "Ordinary people",
+     "score": 0,
+     "why": "No clear move."
+    },
+    {
+     "name": "The very rich",
+     "score": null,
+     "why": "Not judged."
+    },
+    {
+     "name": "Companies",
+     "score": null,
+     "why": "Not judged."
+    }
+   ]
+  },
+  {
+   "date": "1989-11-09",
+   "label": "1989",
+   "headline": "The Berlin Wall opened.",
+   "next": "Millions of East Germans visited the West in the following days, and most of the wall through the city was torn down in 1990.",
+   "sources": [
+    {
+     "name": "City of Berlin",
+     "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html"
+    }
+   ],
+   "holders": [
+    {
+     "name": "Rulers",
+     "score": -3,
+     "why": "East Germany’s leaders announced new travel rules early, by mistake, and lost control of the border."
+    },
+    {
+     "name": "Assemblies and courts",
+     "score": null,
+     "why": "Not judged."
+    },
+    {
+     "name": "Ordinary people",
+     "score": 3,
+     "why": "Crowds turned up at the checkpoints, and guards with no orders faced them."
+    },
+    {
+     "name": "The very rich",
+     "score": null,
+     "why": "Not judged."
+    },
+    {
+     "name": "Companies",
+     "score": null,
+     "why": "Not judged."
+    }
+   ]
+  }
+ ]
+}

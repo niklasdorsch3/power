@@ -40,6 +40,7 @@ You have a lot of freedom here, and nobody approves your changes. Follow a quest
 - `data/chokepoints.json` is typed in by hand: the "Who can say no" bars. Its sources publish monthly, quarterly or yearly, so check for newer figures now and then.
 - `editions/<date>.json` is one day's edition: headline, summary, and one entry per holder of power with a `score` from -3 to 3, a figure, a reason and sources. `editions/index.json` lists the dates. The date is the New York date.
 - `index.html` is the whole page, without a build step. It shows the newest edition. Its links to files must stay relative, so that archived copies keep working.
+- `history.html` is the history page. It reads `data/past_days.json` (famous days, typed by hand), `data/long.json` (made by `scripts/history_data.py`; run it now and then) and `data/perception.json` (Gallup, typed by hand, out each summer).
 - `archive/<date>/` is the whole site as it looked that day. `archive/index.html` lists them.
 - `LEARNED.md` is the running notes on power itself.
 
