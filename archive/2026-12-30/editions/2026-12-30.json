@@ -1,14 +1,14 @@
 {
  "date": "2026-12-30",
- "written_at": "2026-12-30T13:55:00-05:00",
- "headline": "The president gained power today. Corporations lost some.",
- "summary": "The US bombed Cuba on Monday without approval from Congress, and nothing has stopped the president since. The ten biggest companies were down about $390 billion by early afternoon.",
+ "written_at": "2026-12-30T19:20:00-05:00",
+ "headline": "The president gained power today. Corporations lost a little.",
+ "summary": "The US bombed Cuba on Monday without approval from Congress, and nothing has stopped the president since. The ten biggest companies lost about $270 billion on the stock market today.",
  "holders": [
   {
    "name": "The US president",
    "score": 2,
-   "figure": "Congress has not approved the Cuba strikes",
-   "why": "On Tuesday night he promised to go on until there is “a free Cuba”. On Wednesday Germany said it does not find the strike lawful, and lawmakers questioned the threat. The first vote to stop him is planned for January 5, and he is expected to veto it.",
+   "figure": "No vote or ruling has stopped the Cuba strikes",
+   "why": "On Tuesday night he promised to go on until there is “a free Cuba”. On Wednesday Germany said it does not find the strike lawful, and the first House vote to curb him is set for January 5. Separately, a judge let a planning commission go ahead with a New Year’s Eve meeting on his building projects, while saying the rushed votes may be unlawful.",
    "sources": [
     {
      "name": "NPR",
@@ -23,28 +23,28 @@
      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
     },
     {
-     "name": "NPR: lawmakers’ doubts",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+     "name": "CBS News: ruling",
+     "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
     }
    ]
   },
   {
    "name": "Congress and courts",
-   "score": 1,
-   "figure": "1 ruling against the president on Tuesday",
-   "why": "A federal judge found he is likely breaking the Constitution by selling Wall Street early access to his posts, but has not ordered him to stop. A chip export law Congress passed unanimously is also due to take effect without his signature.",
+   "score": 0,
+   "figure": "No clear move today",
+   "why": "A judge said the District of Columbia had no legal standing to stop the New Year’s Eve meeting. A House vote on Cuba is scheduled but has not happened.",
    "sources": [
     {
-     "name": "NBC News / AP",
-     "url": "https://www.nbcnews.com/politics/donald-trump/judge-says-president-likely-violates-constitution-truth-social-posts-rcna616987"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
     },
     {
-     "name": "Anadolu",
-     "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
     },
     {
-     "name": "BBC: chip law",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/congress/house-will-vote-cuba-war-powers-resolution-next-tuesday"
     }
    ]
   },
@@ -52,19 +52,19 @@
    "name": "Voters and workers",
    "score": 0,
    "figure": "No clear move today",
-   "why": "The Congress they elected in November takes over on Sunday, and Democrats will run both chambers. Until then, nothing they decided has taken effect.",
+   "why": "The Congress elected in November takes over on Sunday, with Democrats in control. Until then, nothing voters decided has taken effect.",
    "sources": [
     {
-     "name": "Anadolu",
-     "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction"
     }
    ]
   },
   {
    "name": "Billionaires",
    "score": -1,
-   "figure": "−$56 billion, out of $20 trillion",
-   "why": "The world’s 3,339 billionaires lost 0.3% of their wealth by 1:48 p.m. New York time. Elon Musk alone lost $24 billion and still has $938 billion.",
+   "figure": "−$42 billion, out of $20 trillion",
+   "why": "The world’s 3,339 billionaires lost 0.2% of their wealth, counted at 7 p.m. New York time. Elon Musk lost $17 billion and still has $945 billion.",
    "sources": [
     {
      "name": "Forbes real-time list",
@@ -74,24 +74,28 @@
   },
   {
    "name": "Corporations",
-   "score": -2,
-   "figure": "−$390 billion for the ten biggest",
-   "why": "They fell 1.4% by 1:48 p.m., more than world stocks at 0.7%, and still hold 19% of the value of all listed companies. Separately, Snap agreed with a group of states to pay about $350 million and change how teenagers use Snapchat, if courts approve.",
+   "score": -1,
+   "figure": "−$270 billion for the ten biggest",
+   "why": "They fell 1.0%, a little more than world stocks at 0.7%, and still hold 19% of the value of all listed companies. South Korea blocked internet giant Naver from buying the country’s largest crypto exchange. Snap agreed with states to pay about $350 million, if courts approve. And Google said a hacker copied code for two of its newest AI models.",
    "sources": [
     {
      "name": "CompaniesMarketCap",
      "url": "https://companiesmarketcap.com/"
     },
     {
-     "name": "AP via WTOP",
-     "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+     "name": "Al Jazeera: Naver",
+     "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange"
     },
     {
-     "name": "CNBC: Snap",
-     "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+     "name": "BBC: Snap",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
+    },
+    {
+     "name": "BBC: Google",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
     }
    ]
   }
  ],
- "watch": "On Thursday a federal commission votes on the president’s building projects in Washington, unless a court stops it. On January 3 the new Congress takes over, and on January 5 the House votes on Cuba."
+ "watch": "The planning commission meets on Thursday. The new Congress takes over on January 3 and the House votes on Cuba on January 5. In February, heads of AI companies, Google and Anthropic among them, are due to testify."
 }

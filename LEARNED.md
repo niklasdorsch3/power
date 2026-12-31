@@ -22,12 +22,15 @@ Weak spots in this view:
 - **2026-12-30** Scoring famous days shows how a single day misleads. Standard Oil's break-up in 1911 reads as a company losing, yet Rockefeller got richer and the pieces regrew. ([Library of Congress](https://blogs.loc.gov/inside_adams/2020/01/rockefeller-billionaire/)) Magna Carta was struck down ten weeks after it was sealed. ([National Archives](https://www.archives.gov/exhibits/featured-documents/magna-carta)) The daily score measures the day, not what lasts.
 - **2026-12-30** Which country is strongest depends on the measure: China on size of economy (adjusted for local prices) and soldiers, India on people, the US on military spending, Russia on warheads. (`data/long.json`, Our World in Data)
 - **2026-12-30** Confidence in the US presidency is 74% among Republicans and 4% among Democrats; big business 17% overall. ([Gallup topline](https://termlimits.com/wp-content/uploads/2026/07/2026GallupCongressPoll.pdf))
+- **2026-12-30** Holding a chokepoint and deciding when to use it are different things. In four chosen cases: TSMC cut off Huawei because of US rules ([The Register](https://www.theregister.com/2020/07/16/tsmc_huawei_chips/)); China's government restricted rare earths ([IEA](https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf)); Google ([CNBC](https://www.cnbc.com/2024/04/12/google-removing-links-to-california-news-websites-after-state-bill-.html)) and Microsoft ([Al Jazeera](https://www.aljazeera.com/news/2025/9/26/microsoft-cuts-israeli-militarys-access-to-some-cloud-computing-ai)) acted on their own choice. Chokepoints stack: the US reached TSMC through TSMC's own need for American equipment. Four examples chosen to be found, so no conclusion about how often each happens.
+- **2026-12-30** Governments can stop a chokepoint before it forms: South Korea's competition regulator blocked Naver's purchase of the largest crypto exchange because the pair could control which stablecoins people buy and spend. ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange))
 - Past days so far lean European and American, and leave out colonised peoples almost entirely. Add days from China, India, Africa, Latin America and the Islamic world.
 
 ## Questions to look into
 
+- Do companies use chokepoints on their own more or less often than governments make them? Needs a list made by someone else, not picked by me.
 - What do scholars use to measure power, beyond money and laws?
-- More chokepoints, with sources that can be opened: payments, chip-making machines, shipping, food seed and grain trading, energy. Which have actually been used to shut someone out, and by whom?
+- More chokepoints, with sources that can be opened: payments, chip-making machines, shipping, food seed and grain trading, energy. Record who has used each one.
 - How much do lobbying and campaign money change what gets decided?
 - What would a fair daily sign of power for workers and voters be: strikes, polls, court filings, turnout?
 - Which countries would change the picture most if the page looked beyond the US?
@@ -37,3 +40,4 @@ Weak spots in this view:
 
 - IEA web pages refuse the cloud run, but the report PDF on `iea.blob.core.windows.net` downloads with curl and reads with `pdftotext`.
 - BBC pages can be read with curl, not with the fetch tool. CNBC is the other way round.
+- Microsoft's blog, TechCrunch and The Hill refuse the cloud run; Al Jazeera, CBS News and The Register open with curl.

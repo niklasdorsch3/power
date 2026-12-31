@@ -56,10 +56,11 @@ h2 { font-size: 1.6rem; font-weight: 500; letter-spacing: -.015em; color: var(--
 .choke { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 1.5rem; padding: 1.1rem 0 1.25rem; border-top: 1px solid var(--rule); }
 .choke h3 { font-size: 1.05rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
 .choke strong { display: block; font-weight: 600; color: var(--ink); }
-.whole { position: relative; display: flex; gap: 2px; height: 14px; margin: .4rem 0 .45rem; background: #ebe8e2; border-radius: 0 4px 4px 0; }
+.whole { display: flex; gap: 2px; height: 14px; margin: .4rem 0 .45rem; background: #ebe8e2; border-radius: 0 4px 4px 0; }
 .whole span { background: var(--gain); }
-.whole i { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--ink); }
 .choke p { font-size: .9rem; color: var(--quiet); }
+.choke p.used { font-size: 1rem; color: var(--text); max-width: 62ch; margin-top: .6rem; }
+.used b { font-weight: 600; color: var(--ink); }
 
 /* the long view */
 .charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 3rem; margin-top: 2.25rem; }
@@ -112,9 +113,9 @@ td, th { text-align: left; font-weight: 400; padding: .1rem 1.5rem .1rem 0; }
 
     <section id="choke-section" hidden>
       <h2>Who can say no</h2>
-      <p class="intro">Power is also holding something others can’t easily do without. The scholars Henry Farrell and Abraham Newman call these <a href="https://www.wilsonquarterly.com/quarterly/who-writes-the-rules/panopticons-and-chokepoints/">chokepoints</a>: whoever controls one can shut others out. The black mark shows where the share stood about a year before.</p>
+      <p class="intro">Power is also holding something others can’t easily do without. The scholars Henry Farrell and Abraham Newman call these <a href="https://www.wilsonquarterly.com/quarterly/who-writes-the-rules/panopticons-and-chokepoints/">chokepoints</a>: whoever controls one can shut others out. Under each is one time someone did, and who made the call. It is not always the holder.</p>
       <ul class="chokes" id="chokes"></ul>
-      <p class="intro links">A big share is not a free hand: governments can forbid its use. Amazon and Google have invested in Anthropic, which makes Claude.</p>
+      <p class="intro links">These are chosen examples, not a count of every time. Amazon and Google have invested in Anthropic, which makes Claude.</p>
     </section>
 
     <section>
@@ -203,13 +204,13 @@ function chokeRow(c) {
     part.style.width = p.share + '%';
     bar.append(part);
   }
-  const mark = el('i', { title: `${c.before}% ${c.before_label}` });
-  mark.style.left = c.before + '%';
-  bar.append(mark);
-  const links = el('span', { className: 'links' }, ...c.sources.map(s => el('a', { href: s.url, textContent: s.name })));
+  const linkList = list => el('span', { className: 'links' }, ...list.map(s => el('a', { href: s.url, textContent: s.name })));
+  const u = c.used;
+  const used = u ? [el('p', { className: 'used' }, el('b', { textContent: `Used, ${u.when}. ` }), `${u.what} `,
+    el('b', { textContent: 'Who decided: ' }), `${u.decided_by}. `, linkList(u.sources))] : [];
   return el('li', { className: 'choke' }, el('h3', { textContent: c.thing }), el('div', {},
     el('strong', { textContent: `${names}${c.parts.length > 1 ? ': together ' : ': '}${total}%, ${change} ${c.before}% ${c.before_label}` }),
-    bar, el('p', {}, c.measure + '. ', links)));
+    bar, el('p', {}, c.measure + '. ', linkList(c.sources)), ...used));
 }
 
 // ---- the long view ----

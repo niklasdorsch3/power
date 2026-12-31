@@ -1,44 +1,142 @@
 {
- "about": "Things others cannot easily do without, and how much of each one company or country holds. Typed in by hand from the sources named. Each has the newest figure and one about a year earlier.",
+ "about": "Things others cannot easily do without, and how much of each one company or country holds. Typed in by hand from the sources named. Each has the newest figure and one about a year earlier. \"used\" is one documented time the holder shut someone out, and who made that call.",
  "checked": "2026-12-30",
  "items": [
   {
    "thing": "Making chips that other firms design",
    "measure": "Share of sales among the ten largest chip foundries, July to September 2026",
-   "parts": [{"name": "TSMC", "share": 74}],
+   "parts": [
+    {
+     "name": "TSMC",
+     "share": 74
+    }
+   ],
    "before": 71,
    "before_label": "a year earlier",
    "sources": [
-    {"name": "TrendForce 2026", "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html"},
-    {"name": "TrendForce 2025", "url": "https://www.trendforce.com/presscenter/news/20251212-12834.html"}
-   ]
+    {
+     "name": "TrendForce 2026",
+     "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html"
+    },
+    {
+     "name": "TrendForce 2025",
+     "url": "https://www.trendforce.com/presscenter/news/20251212-12834.html"
+    }
+   ],
+   "used": {
+    "when": "July 2020",
+    "what": "TSMC said it would stop supplying Huawei, its second-largest customer, from September.",
+    "decided_by": "The US government, whose rules cover chips made with American equipment",
+    "sources": [
+     {
+      "name": "The Register",
+      "url": "https://www.theregister.com/2020/07/16/tsmc_huawei_chips/"
+     },
+     {
+      "name": "Fortune: it did stop",
+      "url": "https://fortune.com/asia/2024/10/24/tsmc-cuts-off-customer-secretly-funneling-chips-to-huawei/"
+     }
+    ]
+   }
   },
   {
    "thing": "Searching the web",
    "measure": "Share of searches worldwide, November 2026",
-   "parts": [{"name": "Google", "share": 91}],
+   "parts": [
+    {
+     "name": "Google",
+     "share": 91
+    }
+   ],
    "before": 90,
    "before_label": "a year earlier",
-   "sources": [{"name": "StatCounter", "url": "https://gs.statcounter.com/search-engine-market-share"}]
+   "sources": [
+    {
+     "name": "StatCounter",
+     "url": "https://gs.statcounter.com/search-engine-market-share"
+    }
+   ],
+   "used": {
+    "when": "April 2024",
+    "what": "Google removed links to California news sites for some users while lawmakers weighed making it pay publishers.",
+    "decided_by": "Google itself",
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2024/04/12/google-removing-links-to-california-news-websites-after-state-bill-.html"
+     }
+    ]
+   }
   },
   {
    "thing": "Refining rare earths, which magnets need",
    "measure": "Share of world refining, 2025",
-   "parts": [{"name": "China", "share": 85}],
+   "parts": [
+    {
+     "name": "China",
+     "share": 85
+    }
+   ],
    "before": 90,
    "before_label": "in 2024",
-   "sources": [{"name": "International Energy Agency", "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf"}]
+   "sources": [
+    {
+     "name": "International Energy Agency",
+     "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf"
+    }
+   ],
+   "used": {
+    "when": "April 2025",
+    "what": "China restricted exports of seven rare earths. Some carmakers abroad had to cut or halt production.",
+    "decided_by": "China’s government",
+    "sources": [
+     {
+      "name": "International Energy Agency",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf"
+     }
+    ]
+   }
   },
   {
    "thing": "Renting out computing power (the cloud)",
    "measure": "Share of what organisations spent, July to September 2026",
-   "parts": [{"name": "Amazon", "share": 26}, {"name": "Microsoft", "share": 19}, {"name": "Google", "share": 16}],
+   "parts": [
+    {
+     "name": "Amazon",
+     "share": 26
+    },
+    {
+     "name": "Microsoft",
+     "share": 19
+    },
+    {
+     "name": "Google",
+     "share": 16
+    }
+   ],
    "before": 62,
    "before_label": "a year earlier",
    "sources": [
-    {"name": "Synergy Research 2026", "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion"},
-    {"name": "Synergy Research 2025", "url": "https://www.srgresearch.com/articles/cloud-market-share-trends-big-three-together-hold-63-while-oracle-and-the-neoclouds-inch-higher"}
-   ]
+    {
+     "name": "Synergy Research 2026",
+     "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion"
+    },
+    {
+     "name": "Synergy Research 2025",
+     "url": "https://www.srgresearch.com/articles/cloud-market-share-trends-big-three-together-hold-63-while-oracle-and-the-neoclouds-inch-higher"
+    }
+   ],
+   "used": {
+    "when": "September 2025",
+    "what": "Microsoft cut some services to a unit of Israel’s defence ministry, after press reports that it used them for mass surveillance of Palestinians.",
+    "decided_by": "Microsoft itself, under its own terms",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/9/26/microsoft-cuts-israeli-militarys-access-to-some-cloud-computing-ai"
+     }
+    ]
+   }
   }
  ]
 }
