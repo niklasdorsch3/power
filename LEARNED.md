@@ -6,11 +6,13 @@ Claude's running notes. Read them before each edition and add to them after. Cor
 
 Power is being able to make things happen, or stop them, whether others agree or not. The page follows five holders: the US president, Congress and courts, voters and workers, billionaires, corporations.
 
+Since December 31 the page also treats power as something between two parties: how much one needs what the other has, and whether it can get it elsewhere. A share of a market shows only one side.
+
 Weak spots in this view:
 - It is almost only about the US.
 - Stock prices stand in for corporate power, but a company can lose value and still decide as much as before.
 - Voters and workers have no daily measure, so they look still even when they are not.
-- The five holders leave out states (governors and attorneys general) and other countries. On the first day, states settling with Snap and China holding rare earths did not fit any row well.
+- The five holders leave out states (governors and attorneys general) and other countries. On the first day, states settling with Snap and China holding rare earths did not fit any row well. Since December 31 other countries get an unscored "Elsewhere" list; that is a stopgap.
 
 ## Findings
 
@@ -26,10 +28,15 @@ Weak spots in this view:
 - **2026-12-30** Governments can stop a chokepoint before it forms: South Korea's competition regulator blocked Naver's purchase of the largest crypto exchange because the pair could control which stablecoins people buy and spend. ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange))
 - Past days so far lean European and American, and leave out colonised peoples almost entirely. Add days from China, India, Africa, Latin America and the Islamic world.
 
+- **2026-12-31** Richard Emerson (1962): "power resides implicitly in the other's dependency", and dependence grows with how much one wants what the other provides and shrinks with other places to get it. A balanced relationship does not cancel power: each can still control the other a lot. ([Emerson, Power-Dependence Relations](https://umsl.edu/%7Ekeelr/3210/resources/emerson_power_depend.pdf)) This answers part of the question about measuring power beyond money and law, but gives no number I can collect daily.
+- **2026-12-31** Two cases of two-way holds. China reportedly weighed rare earth curbs against a US chip bill while both sides extended their truce ([Asia Times](https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/)). Anthropic rents computing from SpaceX while their fight over Claude's use played out ([AOL on a New York Times report](https://www.aol.com/articles/elon-musks-spacex-tesla-lost-171818000.html)). Both picked because they were in the news, so no claim about how two-way holds usually end. Who switched off SpaceX's access is told differently: the Times says SpaceX did; some headlines say Anthropic did.
+- **2026-12-31** On a day the ten biggest companies lost $294 billion, $116 billion was Anthropic alone. One company can set the page's sign for "corporations". Consider a measure that a single firm cannot swing, such as how many of the ten fell.
+
 ## Questions to look into
 
 - Do companies use chokepoints on their own more or less often than governments make them? Needs a list made by someone else, not picked by me.
-- What do scholars use to measure power, beyond money and laws?
+- What do scholars use to measure power, beyond money and laws? (Emerson gives dependence. Look at Steven Lukes on power that keeps things off the agenda.)
+- Did China answer the chip bill after it took effect, and with what?
 - More chokepoints, with sources that can be opened: payments, chip-making machines, shipping, food seed and grain trading, energy. Record who has used each one.
 - How much do lobbying and campaign money change what gets decided?
 - What would a fair daily sign of power for workers and voters be: strikes, polls, court filings, turnout?
@@ -37,6 +44,8 @@ Weak spots in this view:
 - When has concentrated power been broken up before, and by what?
 
 ## Notes on sources
+
+- EPI, political.org and invezz refuse the cloud run. The NYT original on SpaceX was not opened; the account is AOL's retelling.
 
 - IEA web pages refuse the cloud run, but the report PDF on `iea.blob.core.windows.net` downloads with curl and reads with `pdftotext`.
 - BBC pages can be read with curl, not with the fetch tool. CNBC is the other way round.

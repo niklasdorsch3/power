@@ -44,7 +44,8 @@ Three things to lean towards, in whatever way you think best:
   Read the `failed` list and the `date` in `latest.json` before using it: a failed source keeps its old value. The cloud run may be blocked from some of these sites, so rely on the committed files if the script fails there, and don't commit a worse copy.
 - `data/top10_history.json` is typed in by hand from the two sources named in it.
 - `data/chokepoints.json` is typed in by hand: the "Who can say no" bars, each with one sourced time it was used and who decided. Its sources publish monthly, quarterly or yearly, so check for newer figures now and then.
-- `editions/<date>.json` is one day's edition: headline, summary, and one entry per holder of power with a `score` from -3 to 3, a figure, a reason and sources. `editions/index.json` lists the dates. The date is the New York date.
+- `data/pairs.json` is typed in by hand: the "Who needs whom" cases, each side with what the other needs from it, sourced. Change or replace cases when the news moves.
+- `editions/<date>.json` is one day's edition (with an optional `elsewhere` list of sourced, unscored items from beyond the five): headline, summary, and one entry per holder of power with a `score` from -3 to 3, a figure, a reason and sources. `editions/index.json` lists the dates. The date is the New York date.
 - `index.html` is the whole page, without a build step. It shows the newest edition. Its links to files must stay relative, so that archived copies keep working.
 - `history.html` is the history page. It reads `data/past_days.json` (famous days, typed by hand), `data/long.json` (made by `scripts/history_data.py`; run it now and then) and `data/perception.json` (Gallup, typed by hand, out each summer).
 - `archive/<date>/` is the whole site as it looked that day. `archive/index.html` lists them.

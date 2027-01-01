@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-31",
+ "written_at": "2026-12-31T19:45:00-05:00",
+ "headline": "The president gained a little power today. Corporations lost a little.",
+ "summary": "On New Year’s Eve the president raised a tariff on Canada by proclamation. The ten biggest companies fell about twice as much as world stocks, and about 40% of their drop was Anthropic, which makes Claude.",
+ "holders": [
+  {
+   "name": "The US president",
+   "score": 1,
+   "figure": "A 35% tariff on Canadian cars and parts, by proclamation",
+   "why": "He announced it without a vote in Congress; the proclamation gives no start date. A planning commission led by his appointee approved his golf course plan 7 to 4, but a judge’s order still blocks the work. US media reported he is weighing new strikes on Iran and has not decided.",
+   "sources": [
+    {
+     "name": "NPR: tariff",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    },
+    {
+     "name": "NPR: golf course",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    },
+    {
+     "name": "BBC: Iran",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+    }
+   ]
+  },
+  {
+   "name": "Congress and courts",
+   "score": 0,
+   "figure": "No clear move today",
+   "why": "A ban on Chinese cars that lawmakers of both parties wrote is now signed into law. The court order on the golf course still stands, but it is not new. Democrats take control of Congress on Sunday.",
+   "sources": [
+    {
+     "name": "BBC: car ban",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    }
+   ]
+  },
+  {
+   "name": "Voters and workers",
+   "score": 0,
+   "figure": "No clear move today",
+   "why": "Nothing changed today. On Friday, 16 states raise their minimum wage.",
+   "sources": [
+    {
+     "name": "Fisher Phillips",
+     "url": "https://www.fisherphillips.com/en/insights/insights/employer-cheat-sheet-for-workplace-laws-taking-effect-january-1-2027"
+    }
+   ]
+  },
+  {
+   "name": "Billionaires",
+   "score": 0,
+   "figure": "−$16 billion, out of $19.9 trillion",
+   "why": "Less than a tenth of one percent of the wealth on the Forbes list, counted at 7 p.m. New York time. Elon Musk gained $8 billion and has $953 billion.",
+   "sources": [
+    {
+     "name": "Forbes real-time list",
+     "url": "https://www.forbes.com/real-time-billionaires/"
+    }
+   ]
+  },
+  {
+   "name": "Corporations",
+   "score": -1,
+   "figure": "−$294 billion for the ten biggest",
+   "why": "They fell 1.1% against 0.5% for world stocks. Anthropic fell 5.7%, or $116 billion. The news about it that day included a lawsuit by two users who say it inspected their computers without consent, and reports of its dispute with SpaceX. Claude cannot tell how much either moved the price.",
+   "sources": [
+    {
+     "name": "CompaniesMarketCap",
+     "url": "https://companiesmarketcap.com/"
+    },
+    {
+     "name": "Tom’s Hardware: lawsuit",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    },
+    {
+     "name": "AOL, on a New York Times report",
+     "url": "https://www.aol.com/articles/elon-musks-spacex-tesla-lost-171818000.html"
+    }
+   ]
+  }
+ ],
+ "elsewhere": [
+  {
+   "text": "China’s leader Xi Jinping used his New Year address to urge more people in Taiwan to support “reunification”. He gave no timeline.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
+    }
+   ]
+  },
+  {
+   "text": "Congo’s government and a rebel alliance that includes M23 agreed to a month-long pause in fighting, brokered in Qatar.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
+    }
+   ]
+  },
+  {
+   "text": "A rights group said Cuba moved opposition leader Manuel Cuesta Morua from secret detention to house arrest on Wednesday.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+    }
+   ]
+  }
+ ],
+ "watch": "Higher minimum wages in 16 states arrive on Friday. The new Congress takes over on January 3 and the House votes on Cuba on January 5."
+}
