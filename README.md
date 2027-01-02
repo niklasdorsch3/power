@@ -1,6 +1,6 @@
 # power
 
-Who gained power today, who lost it, who needs whom, and how power has concentrated over time.
+Who gained power today, who lost it, what it takes to stop a president, and how power has concentrated over time.
 
 **https://niklasdorsch.com/power/**
 

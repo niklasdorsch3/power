@@ -8,5 +8,10 @@
   "date": "2026-12-31",
   "headline": "The president gained a little power today. Corporations lost a little.",
   "changed": "New: a \"Who needs whom\" part with two cases where each side holds something the other needs, and a day-by-day grid of scores you can tap, which replaces the list of earlier days. A short unscored list of news from elsewhere was added, and the \"used\" stories under each chokepoint now open on a tap."
+ },
+ {
+  "date": "2027-01-01",
+  "headline": "The president gained power today. Congress lost a little.",
+  "changed": "New: Can Congress stop it? Drag the votes in each house and see whether a law to end the war would pass or survive a veto. It replaces Who needs whom, to keep the page short. Holidays no longer repeat the last trading day's market changes."
  }
 ]

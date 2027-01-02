@@ -1,0 +1,118 @@
+{
+ "date": "2027-01-01",
+ "written_at": "2027-01-01T19:45:00-05:00",
+ "headline": "The president gained power today. Congress lost a little.",
+ "summary": "He ordered new strikes on Iran two days before a Congress run by the other party takes office. Stock markets were closed, so the money rows did not move.",
+ "holders": [
+  {
+   "name": "The US president",
+   "score": 2,
+   "figure": "Major strikes on Iran, without a vote in Congress",
+   "why": "He announced a missile, air and drone attack on his own decision and said he had an absolute duty to act. CNN reports it was the first such attack in more than three months. Iran said it had begun to hit back, so how much he can control from here is open.",
+   "sources": [
+    {
+     "name": "Al Jazeera: no approval",
+     "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/amp/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    }
+   ]
+  },
+  {
+   "name": "Congress and courts",
+   "score": -1,
+   "figure": "The war resumed although Congress had voted to end it",
+   "why": "In June both houses passed an order to end the fighting, but it was the kind that does not become law. The next House speaker now promises a binding bill early next week. In California, the Supreme Court refused to back the governor’s plan to spare hundreds of people on death row: a court did say no to an executive there.",
+   "sources": [
+    {
+     "name": "10News: June vote",
+     "url": "https://www.10news.com/us-news/iran-war/senate-passes-war-powers-resolution-rebuking-trumps-intervention-in-iran"
+    },
+    {
+     "name": "CNN: speaker’s pledge",
+     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+     "name": "NPR: California",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+    }
+   ]
+  },
+  {
+   "name": "Voters and workers",
+   "score": 0,
+   "figure": "Pay floors rose in 16 states, decided earlier",
+   "why": "The Economic Policy Institute counts 6.6 million workers getting a raise. Lawmakers, and in some states voters, decided these before today, so the page does not score it as a new shift.",
+   "sources": [
+    {
+     "name": "FOX 9",
+     "url": "https://www.fox9.com/news/16-states-boosting-minimum-wage"
+    }
+   ]
+  },
+  {
+   "name": "Billionaires",
+   "score": 0,
+   "figure": "Markets closed for New Year’s Day",
+   "why": "No trading day to measure. The last full reading, on December 31, was $19.9 trillion for the whole Forbes list.",
+   "sources": [
+    {
+     "name": "Forbes real-time list",
+     "url": "https://www.forbes.com/real-time-billionaires/"
+    }
+   ]
+  },
+  {
+   "name": "Corporations",
+   "score": 0,
+   "figure": "Markets closed for New Year’s Day",
+   "why": "No prices moved and nothing clear changed what big companies can decide. The ten biggest were last worth $27.3 trillion, at the December 31 close.",
+   "sources": [
+    {
+     "name": "CompaniesMarketCap",
+     "url": "https://companiesmarketcap.com/"
+    }
+   ]
+  }
+ ],
+ "elsewhere": [
+  {
+   "text": "A 48-hour ceasefire between Russia and Ukraine ran out, and missile alerts followed in Kyiv within minutes. A third pause is scheduled for January 5 to 7.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+    }
+   ]
+  },
+  {
+   "text": "Venezuela’s opposition leader Maria Corina Machado called for protests on January 23 to demand a date for a presidential election.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+    }
+   ]
+  },
+  {
+   "text": "China threatened to take countermeasures against the new US ban on Chinese cars.",
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/amp/"
+    }
+   ]
+  }
+ ],
+ "watch": "The new Congress, run by Democrats, is sworn in on Sunday, January 3. Its leader in the House says a bill to end the Iran war comes early next week."
+}

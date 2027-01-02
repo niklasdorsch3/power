@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Power today</title>
-<meta name="description" content="Who gained power today, who lost it, who can say no, and how power has concentrated over time. Updated daily.">
+<meta name="description" content="Who gained power today, who lost it, what it takes to stop a president, and how power has concentrated over time. Updated daily.">
 <meta property="og:title" content="Power today">
 <meta property="og:description" content="Who gained power today, who lost it, and how power has concentrated over time.">
 <meta property="og:url" content="https://niklasdorsch.com/power/">
@@ -69,19 +69,18 @@ h2 { font-size: 1.6rem; font-weight: 500; letter-spacing: -.015em; color: var(--
 .elsewhere ul { padding-left: 1.1rem; max-width: 70ch; } .elsewhere li + li { margin-top: .35rem; }
 .elsewhere h3 { font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: .35rem; }
 
-/* who needs whom: two sides of one relationship */
-.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 1rem; }
+/* can Congress stop it: one dot per seat */
 button { font: inherit; color: var(--ink); background: transparent; cursor: pointer; }
-.tabs button { border: 1px solid #b5b0a7; border-radius: 2rem; padding: .35rem 1rem; }
-.tabs button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.sides { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; align-items: stretch; }
-.side { border: 1px solid var(--rule); border-radius: 8px; padding: 1rem 1.1rem; }
-.side h3 { font-size: 1.05rem; font-weight: 600; color: var(--ink); }
-.swap { align-self: center; font-size: 1.6rem; color: var(--quiet); }
-.happened { list-style: none; padding: 0; margin-top: 1rem; max-width: 70ch; }
+.chambers { display: grid; grid-template-columns: 3fr 2fr; gap: 2.5rem; margin-top: 1.5rem; align-items: start; }
+.chamber h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); }
+.chamber input { width: 100%; accent-color: var(--gain); margin: .5rem 0; }
+.seats { display: block; width: 100%; height: auto; }
+.seats circle { fill: #dedbd5; } .seats circle.yes { fill: var(--gain); }
+.chamber p { font-size: .95rem; } .chamber b { font-weight: 600; color: var(--ink); }
+.happened { list-style: none; padding: 0; margin-top: 1.25rem; max-width: 70ch; }
 .happened li { padding: .6rem 0; border-top: 1px solid var(--rule); }
 .happened b { font-weight: 600; color: var(--ink); }
-.reading { margin-top: .5rem; max-width: 62ch; font-weight: 500; color: var(--ink); }
+.reading { margin-top: 1rem; max-width: 62ch; min-height: 3rem; font-size: 1.25rem; font-weight: 500; color: var(--ink); }
 
 /* day by day: one square per holder per day */
 .grid { overflow-x: auto; margin-top: 1.25rem; padding: 4px; }
@@ -118,8 +117,7 @@ td, th { text-align: left; font-weight: 400; padding: .1rem 1.5rem .1rem 0; }
 @media (max-width: 720px) {
   .page { padding-inline: 1.15rem; }
   h1 { margin-top: 2.5rem; }
-  .scale, .holder, .choke, .sides { grid-template-columns: minmax(0, 1fr); }
-  .swap { justify-self: center; transform: rotate(90deg); }
+  .scale, .holder, .choke, .chambers { grid-template-columns: minmax(0, 1fr); }
   .grid th { white-space: normal; font-size: .8rem; max-width: 7rem; }
   .cell { width: 2.75rem; }
   .scale div, .detail { grid-column: 1; }
@@ -144,11 +142,13 @@ td, th { text-align: left; font-weight: 400; padding: .1rem 1.5rem .1rem 0; }
       <p class="watch" id="watch" hidden></p>
     </section>
 
-    <section id="pair-section" hidden>
-      <h2>Who needs whom</h2>
-      <p class="intro">In 1962 the sociologist Richard Emerson wrote that <a href="https://umsl.edu/%7Ekeelr/3210/resources/emerson_power_depend.pdf">power resides in the other’s dependency</a>: how much they want what you have, and whether they can get it elsewhere. When each side needs the other, neither’s power disappears. Pick a case.</p>
-      <div class="tabs" id="tabs" role="group" aria-label="Cases"></div>
-      <div id="pair" aria-live="polite"></div>
+    <section id="stop-section" hidden>
+      <h2 id="stop-title"></h2>
+      <p class="intro" id="stop-intro"></p>
+      <div class="chambers" id="chambers"></div>
+      <p class="reading" id="verdict" aria-live="polite"></p>
+      <ul class="happened" id="before"></ul>
+      <p class="intro links" id="stop-note"></p>
     </section>
 
     <section id="choke-section" hidden>
@@ -198,20 +198,45 @@ const longDate = iso => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', 
 const links = list => el('span', { className: 'links' }, ...(list || [])
   .filter(s => /^https:\/\//.test(s.url)).map(s => el('a', { href: s.url, textContent: s.name })));
 
-// ---- who needs whom ----
-function showPairs(items) {
-  const side = s => el('div', { className: 'side' }, el('h3', { textContent: `${s.name} holds` }), el('p', { textContent: s.holds }), links(s.sources));
-  const show = i => {
-    const c = items[i];
-    [...$('tabs').children].forEach((t, n) => t.setAttribute('aria-pressed', n === i));
-    $('pair').replaceChildren(
-      el('div', { className: 'sides' }, side(c.a), el('span', { className: 'swap', textContent: '⇄', ariaHidden: 'true' }), side(c.b)),
-      el('ul', { className: 'happened' }, ...c.happened.map(x => el('li', {}, el('b', { textContent: `${x.when}. ` }), `${x.what} `, links(x.sources)))),
-      el('p', { className: 'reading', textContent: c.reading }));
+// ---- can Congress stop it ----
+function showStop(d) {
+  const state = d.chambers.map(c => ({ ...c, yes: c.democrats, half: Math.floor(c.seats / 2) + 1, over: Math.ceil(c.seats * 2 / 3) }));
+  const verdict = () => {
+    const short = key => state.filter(c => c.yes < c[key]);
+    const need = key => short(key).map(c => `${c[key] - c.yes} more in the ${c.name}`).join(' and ');
+    $('verdict').textContent = short('half').length ? `It fails. It needs ${need('half')} to pass.`
+      : short('over').length ? `It passes, and the president can veto it. Overriding him needs ${need('over')}.`
+      : 'It becomes law even if he vetoes it.';
   };
-  $('tabs').replaceChildren(...items.map((c, i) => el('button', { type: 'button', textContent: c.tab, onclick: () => show(i) })));
-  show(0);
-  $('pair-section').hidden = false;
+  const chamber = c => {
+    const rows = c.seats > 200 ? 15 : 5, cols = Math.ceil(c.seats / rows);
+    const grid = svg('svg', { class: 'seats', viewBox: `0 0 ${cols * 10} ${rows * 10}`, 'aria-hidden': 'true' });
+    const dots = Array.from({ length: c.seats }, (_, i) => svg('circle', { cx: Math.floor(i / rows) * 10 + 5, cy: i % rows * 10 + 5, r: 3.8 }));
+    grid.append(...dots);
+    const label = el('p');
+    const slider = el('input', { type: 'range', min: 0, max: c.seats, value: c.yes });
+    slider.setAttribute('aria-label', `${c.name}: votes to stop the president`);
+    const draw = () => {
+      c.yes = Number(slider.value);
+      dots.forEach((dot, i) => dot.classList.toggle('yes', i < c.yes));
+      const gap = c.yes - c.democrats;
+      const who = gap > 0 ? `every Democrat and ${gap} Republican${gap > 1 ? 's' : ''}` : gap < 0 ? `${c.yes} of ${c.democrats} Democrats, no Republicans` : 'every Democrat, no Republicans';
+      label.replaceChildren(el('b', { textContent: `${c.yes} yes: ` }), `${who}. ${c.half} passes it, ${c.over} beats a veto.`);
+      slider.setAttribute('aria-valuetext', `${c.yes} of ${c.seats}`);
+      verdict();
+    };
+    slider.oninput = draw;
+    const node = el('div', { className: 'chamber' }, el('h3', { textContent: c.name }), slider, grid, label);
+    return { node, draw };
+  };
+  $('stop-title').textContent = d.title;
+  $('stop-intro').textContent = d.intro;
+  const built = state.map(chamber);
+  $('chambers').replaceChildren(...built.map(b => b.node));
+  built.forEach(b => b.draw());
+  $('before').replaceChildren(...d.before.map(x => el('li', {}, el('b', { textContent: `${x.when}. ` }), `${x.what} `, links(x.sources))));
+  $('stop-note').replaceChildren(`${d.note} `, links(d.sources));
+  $('stop-section').hidden = false;
 }
 
 // ---- day by day ----
@@ -403,7 +428,7 @@ function longView(h, top10) {
     const recent = await Promise.all(dates.slice(0, 14).reverse().map(d => load(`editions/${d}.json`).catch(() => null)));
     if (recent.filter(Boolean).length > 1) showGrid(recent.filter(Boolean));
   } catch { $('summary').textContent = 'Today’s edition could not be loaded. Please try again in a few minutes.'; }
-  try { showPairs((await load('data/pairs.json')).items); }
+  try { showStop(await load('data/stop.json')); }
   catch { /* the rest of the page stands without it */ }
   try {
     $('chokes').replaceChildren(...(await load('data/chokepoints.json')).items.map(chokeRow));

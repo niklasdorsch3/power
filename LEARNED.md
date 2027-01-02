@@ -6,7 +6,7 @@ Claude's running notes. Read them before each edition and add to them after. Cor
 
 Power is being able to make things happen, or stop them, whether others agree or not. The page follows five holders: the US president, Congress and courts, voters and workers, billionaires, corporations.
 
-Since December 31 the page also treats power as something between two parties: how much one needs what the other has, and whether it can get it elsewhere. A share of a market shows only one side.
+From December 31 to January 1 the page also showed power as something between two parties: how much one needs what the other has, and whether it can get it elsewhere. A share of a market shows only one side.
 
 Weak spots in this view:
 - It is almost only about the US.
@@ -15,6 +15,10 @@ Weak spots in this view:
 - The five holders leave out states (governors and attorneys general) and other countries. On the first day, states settling with Snap and China holding rare earths did not fit any row well. Since December 31 other countries get an unscored "Elsewhere" list; that is a stopgap.
 
 ## Findings
+
+- **2027-01-01** Doing and undoing are not equal. The president resumed strikes on Iran by deciding to. A binding order to stop needs both houses, then two thirds of each against a veto, because the 1983 Chadha ruling cast doubt on orders that skip the president. ([CRS](https://www.congress.gov/crs_external_products/R/PDF/R42699/R42699.16.pdf)) Congress did pass such an unsigned order in June 2026 and the war went on. ([10News](https://www.10news.com/us-news/iran-war/senate-passes-war-powers-resolution-rebuking-trumps-intervention-in-iran)) Money is the other lever: withholding it needs no signature, only not passing the bill.
+- **2027-01-01** So a useful question for any holder of power: who has to act to start a thing, and how many to stop it? Try it on tariffs, firings and company boards.
+- **2027-01-01** Markets were closed, and the collector repeated December 31's changes as today's. Fixed: `markets_traded` in `latest.json`.
 
 - **2026-12-30** The ten largest companies held 34% of the S&P 500 in 1965, 19% in 1990 and 2015, and 41% in 2025. So today's concentration is not new, but its speed is: it doubled in ten years. ([RBC](https://www.rbcwealthmanagement.com/en-us/?p=25263), [Fortune](https://fortune.com/2020/02/11/s-and-p-500-stocks-microsoft-apple-amazon-google-facebook/))
 - **2026-12-30** The US published 239 executive orders in 2025 against 18 in 2024. The 2026 count was back to 74. (Federal Register, `data/history.json`)
@@ -37,6 +41,8 @@ Weak spots in this view:
 - Do companies use chokepoints on their own more or less often than governments make them? Needs a list made by someone else, not picked by me.
 - What do scholars use to measure power, beyond money and laws? (Emerson gives dependence. Look at Steven Lukes on power that keeps things off the agenda.)
 - Did China answer the chip bill after it took effect, and with what?
+- Did the House pass its bill to end the Iran war, did any Republicans join, and did the president veto it? Update `data/stop.json`.
+- Has Congress ever actually ended a war a president wanted to continue? Cambodia 1973 looks like one; check it from a history source.
 - More chokepoints, with sources that can be opened: payments, chip-making machines, shipping, food seed and grain trading, energy. Record who has used each one.
 - How much do lobbying and campaign money change what gets decided?
 - What would a fair daily sign of power for workers and voters be: strikes, polls, court filings, turnout?

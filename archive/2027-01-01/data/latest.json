@@ -1,0 +1,257 @@
+{
+ "companies": {
+  "top10_value_bn": 27280.2,
+  "all_value_bn": 145799.1,
+  "top10_share_pct": 18.71,
+  "count": 11084,
+  "top10_change_bn": -271.5,
+  "top10_change_pct": -0.99,
+  "priced": 10,
+  "top10": [
+   {
+    "name": "Apple",
+    "symbol": "AAPL",
+    "value_bn": 4902.1,
+    "country": "United States",
+    "change_pct": -0.78,
+    "change_bn": -38.5
+   },
+   {
+    "name": "Alphabet (Google)",
+    "symbol": "GOOG",
+    "value_bn": 3413.8,
+    "country": "United States",
+    "change_pct": -0.26,
+    "change_bn": -8.9
+   },
+   {
+    "name": "Microsoft",
+    "symbol": "MSFT",
+    "value_bn": 3396.1,
+    "country": "United States",
+    "change_pct": -1.05,
+    "change_bn": -36.0
+   },
+   {
+    "name": "NVIDIA",
+    "symbol": "NVDA",
+    "value_bn": 3236.4,
+    "country": "United States",
+    "change_pct": -1.33,
+    "change_bn": -43.6
+   },
+   {
+    "name": "Amazon",
+    "symbol": "AMZN",
+    "value_bn": 2919.8,
+    "country": "United States",
+    "change_pct": -0.67,
+    "change_bn": -19.7
+   },
+   {
+    "name": "SpaceX",
+    "symbol": "SPCX",
+    "value_bn": 2068.9,
+    "country": "United States",
+    "change_pct": 0.89,
+    "change_bn": 18.3
+   },
+   {
+    "name": "Anthropic",
+    "symbol": "ANT",
+    "value_bn": 1934.2,
+    "country": "United States",
+    "change_pct": -5.65,
+    "change_bn": -115.8
+   },
+   {
+    "name": "Broadcom",
+    "symbol": "AVGO",
+    "value_bn": 1850.7,
+    "country": "United States",
+    "change_pct": -1.74,
+    "change_bn": -32.8
+   },
+   {
+    "name": "Meta Platforms (Facebook)",
+    "symbol": "META",
+    "value_bn": 1797.4,
+    "country": "United States",
+    "change_pct": -0.29,
+    "change_bn": -5.2
+   },
+   {
+    "name": "Saudi Aramco",
+    "symbol": "2222.SR",
+    "value_bn": 1760.8,
+    "country": "Saudi Arabia",
+    "change_pct": 0.61,
+    "change_bn": 10.7
+   }
+  ]
+ },
+ "billionaires": {
+  "count": 3334,
+  "total_bn": 19939.3,
+  "change_bn": -0.4,
+  "top10_bn": 2829.6,
+  "top10_change_bn": 0.0,
+  "top10": [
+   {
+    "name": "Elon Musk",
+    "worth_bn": 953.2,
+    "change_bn": -0.0
+   },
+   {
+    "name": "Jeff Bezos",
+    "worth_bn": 387.3,
+    "change_bn": 0.0
+   },
+   {
+    "name": "Mark Zuckerberg",
+    "worth_bn": 241.2,
+    "change_bn": -0.0
+   },
+   {
+    "name": "Larry Page",
+    "worth_bn": 233.1,
+    "change_bn": 0.0
+   },
+   {
+    "name": "Sergey Brin",
+    "worth_bn": 214.6,
+    "change_bn": 0.0
+   },
+   {
+    "name": "Michael Dell",
+    "worth_bn": 212.7,
+    "change_bn": -0.0
+   },
+   {
+    "name": "Larry Ellison",
+    "worth_bn": 150.9,
+    "change_bn": 0.0
+   },
+   {
+    "name": "Rob Walton & family",
+    "worth_bn": 146.1,
+    "change_bn": 0.0
+   },
+   {
+    "name": "Steve Ballmer",
+    "worth_bn": 145.4,
+    "change_bn": 0.0
+   },
+   {
+    "name": "Amancio Ortega",
+    "worth_bn": 145.1,
+    "change_bn": 0.0
+   }
+  ]
+ },
+ "president": {
+  "orders_this_year": 0,
+  "recent_documents": [
+   {
+    "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+    "signing_date": "2026-12-11",
+    "publication_date": "2026-12-17",
+    "subtype": "Executive Order",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
+   },
+   {
+    "title": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+    "signing_date": null,
+    "publication_date": "2026-12-16",
+    "subtype": "Memorandum",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas"
+   },
+   {
+    "title": "Establishing the National Compact To Defeat Violent Crime",
+    "signing_date": "2026-12-10",
+    "publication_date": "2026-12-16",
+    "subtype": "Executive Order",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime"
+   },
+   {
+    "title": "Protecting Americans From Foreign Extremism",
+    "signing_date": "2026-12-09",
+    "publication_date": "2026-12-15",
+    "subtype": "Executive Order",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism"
+   },
+   {
+    "title": "Providing an Order of Succession Within the Department of Justice",
+    "signing_date": "2026-12-09",
+    "publication_date": "2026-12-14",
+    "subtype": "Executive Order",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice"
+   },
+   {
+    "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+    "signing_date": "2026-12-04",
+    "publication_date": "2026-12-09",
+    "subtype": "Executive Order",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john"
+   },
+   {
+    "title": "National Pearl Harbor Remembrance Day, 2026",
+    "signing_date": "2026-12-04",
+    "publication_date": "2026-12-09",
+    "subtype": "Proclamation",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026"
+   },
+   {
+    "title": "Granting Pardon to Joe Louis",
+    "signing_date": "2026-12-02",
+    "publication_date": "2026-12-08",
+    "subtype": "Proclamation",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis"
+   },
+   {
+    "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+    "signing_date": "2026-12-01",
+    "publication_date": "2026-12-08",
+    "subtype": "Determination",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act"
+   },
+   {
+    "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+    "signing_date": "2026-11-30",
+    "publication_date": "2026-12-03",
+    "subtype": "Notice",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade"
+   },
+   {
+    "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+    "signing_date": "2026-11-30",
+    "publication_date": "2026-12-03",
+    "subtype": "Notice",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption"
+   },
+   {
+    "title": "Thanksgiving Day, 2026",
+    "signing_date": "2026-11-24",
+    "publication_date": "2026-12-02",
+    "subtype": "Proclamation",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026"
+   }
+  ]
+ },
+ "sp500": {
+  "price": 7265.61,
+  "previous": 7331.44,
+  "change_pct": -0.9,
+  "as_of": "2026-12-31T21:30:26+00:00"
+ },
+ "world_stocks": {
+  "price": 148.18,
+  "previous": 148.98,
+  "change_pct": -0.54,
+  "as_of": "2026-12-31T21:00:00+00:00"
+ },
+ "date": "2027-01-01",
+ "collected_at": "2027-01-02T00:05:47+00:00",
+ "failed": {},
+ "markets_traded": false
+}

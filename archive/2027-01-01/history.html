@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power through history</title>
+<meta name="description" content="Famous days scored for who gained power, who made the world’s goods since 1820, and whom Americans trust.">
+<meta property="og:title" content="Power through history">
+<meta property="og:description" content="Famous days, 200 years of economic weight, and your own ranking of powerful countries.">
+<meta property="og:url" content="https://niklasdorsch.com/power/history.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: light; --paper: #faf9f7; --ink: #111; --text: #444; --quiet: #6b6863; --rule: #dedbd5;
+        --gain: #6a4fb3; --loss: #c4681a; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1rem/1.5 'Space Grotesk', system-ui, sans-serif; color: var(--text); background: var(--paper); }
+.page { max-width: 1040px; margin: 0 auto; padding: 1.75rem 1.5rem 4rem; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-color: #b5b0a7; }
+a:hover { color: var(--ink); text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--gain); outline-offset: 3px; }
+.top { text-align: right; display: flex; justify-content: space-between; gap: 1rem; font-size: .95rem; }
+.top a { white-space: nowrap; color: var(--ink); font-weight: 500; text-decoration: none; }
+h1 { font-size: clamp(2.1rem, 6.2vw, 4.2rem); font-weight: 500; line-height: 1.05; letter-spacing: -.03em;
+     color: var(--ink); max-width: 16ch; margin: 3.5rem 0 1.25rem; text-wrap: balance; }
+.summary { font-size: 1.15rem; max-width: 60ch; }
+h2 { font-size: 1.6rem; font-weight: 500; letter-spacing: -.015em; color: var(--ink); margin: 5rem 0 .4rem; }
+.intro { max-width: 62ch; }
+
+/* today: one row per holder of power, moved left or right of the centre line */
+.scale, .holder { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 1.5rem; }
+.scale { margin-top: 3rem; font-size: .9rem; color: var(--quiet); }
+.scale div { grid-column: 2; display: flex; justify-content: space-between; }
+.holders { list-style: none; padding: 0; }
+.holder { padding: 1.1rem 0 1.4rem; border-top: 1px solid var(--rule); }
+.holder h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.3; color: var(--ink); align-self: center; }
+.track { position: relative; height: 2.5rem; }
+.track::before { content: ''; position: absolute; left: 50%; top: -1.1rem; bottom: 0; width: 1px; background: #b5b0a7; }
+.bar { position: absolute; top: 50%; height: 14px; margin-top: -7px; background: var(--c); }
+.bar.up { left: 50%; border-radius: 0 4px 4px 0; }
+.bar.down { right: 50%; border-radius: 4px 0 0 4px; }
+.still { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px; border-radius: 50%;
+         background: var(--paper); border: 2px solid var(--quiet); }
+.move { position: absolute; top: 50%; transform: translateY(-50%); font-weight: 500; font-size: .95rem; color: var(--ink); white-space: nowrap; }
+.detail { grid-column: 2; max-width: 62ch; }
+.detail strong { display: block; font-weight: 600; color: var(--ink); }
+.links { font-size: .9rem; color: var(--quiet); }
+.links a + a { margin-left: .9rem; }
+.watch { border-top: 1px solid var(--rule); padding-top: 1.1rem; max-width: none; }
+.watch b { font-weight: 600; color: var(--ink); }
+
+/* who can say no: one bar per thing others need */
+.chokes { list-style: none; padding: 0; margin-top: 1.5rem; }
+.choke { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 1.5rem; padding: 1.1rem 0 1.25rem; border-top: 1px solid var(--rule); }
+.choke h3 { font-size: 1.05rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+.choke strong { display: block; font-weight: 600; color: var(--ink); }
+.whole { position: relative; display: flex; gap: 2px; height: 14px; margin: .4rem 0 .45rem; background: #ebe8e2; border-radius: 0 4px 4px 0; }
+.whole span { background: var(--gain); }
+.whole i { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--ink); }
+.choke p { font-size: .9rem; color: var(--quiet); }
+
+/* the long view */
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 3rem; margin-top: 2.25rem; }
+figure h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+figure p { font-size: .95rem; margin-top: .15rem; }
+.plot { position: relative; margin-top: .75rem; }
+.plot svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+svg text { font: 400 13px 'Space Grotesk', system-ui, sans-serif; fill: var(--quiet); }
+svg text.end { font-weight: 600; fill: var(--ink); }
+.tip { position: absolute; top: 0; pointer-events: none; background: var(--ink); color: #fff; font-size: .85rem;
+       line-height: 1.35; padding: .3rem .55rem; border-radius: 4px; white-space: nowrap; transform: translateX(-50%); }
+figcaption { font-size: .85rem; color: var(--quiet); margin-top: .5rem; }
+details { margin-top: .3rem; font-size: .85rem; color: var(--quiet); }
+summary { cursor: pointer; }
+.table { max-height: 14rem; overflow: auto; margin-top: .4rem; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+td, th { text-align: left; font-weight: 400; padding: .1rem 1.5rem .1rem 0; }
+
+.past { list-style: none; padding: 0; margin-top: 1rem; }
+.past li { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
+.about { margin-top: 5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; font-size: .95rem; }
+.about p { max-width: 66ch; } .about p + p { margin-top: .7rem; }
+
+@media (max-width: 720px) {
+  .page { padding-inline: 1.15rem; }
+  h1 { margin-top: 2.5rem; }
+  .scale, .holder, .choke, .past li { grid-template-columns: minmax(0, 1fr); }
+  .scale div, .detail { grid-column: 1; }
+  .past li { gap: 0; }
+  .choke h3 { margin-bottom: .35rem; }
+  .track::before { top: 0; }
+  .charts { grid-template-columns: minmax(0, 1fr); }
+  h2 { margin-top: 3.75rem; }
+}
+
+.days, .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+button, select { font: inherit; color: var(--ink); background: transparent; border: 1px solid #b5b0a7; border-radius: 4px; padding: .3rem .8rem; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.dayhead { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.1; color: var(--ink); font-weight: 500; margin: 2rem 0 1.25rem; max-width: 24ch; }
+.then { margin-top: .75rem; max-width: 66ch; }
+.minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.5rem; margin-top: 2rem; }
+.minis h3 { font-size: 1rem; line-height: 1.3; color: var(--ink); font-weight: 600; min-height: 2.6em; }
+.minis svg { display: block; width: 100%; height: auto; overflow: visible; }
+.minis svg text.end, .trend svg text.end { paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+.sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem 2rem; margin-top: 1.5rem; }
+.sliders label { display: block; color: var(--ink); font-weight: 500; }
+.sliders input { width: 100%; accent-color: var(--gain); }
+.sliders small { display: block; font-weight: 400; color: var(--quiet); }
+.rank { list-style: none; padding: 0; margin-top: 1.25rem; }
+.rank li { display: grid; grid-template-columns: 11rem minmax(0, 1fr) 4rem; gap: 1rem; align-items: center; padding: .4rem 0; border-top: 1px solid var(--rule); }
+.rank li b { font-weight: 500; color: var(--ink); }
+.rank li span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.meter { position: relative; height: 14px; }
+.meter span { position: absolute; inset: 0 auto 0 0; background: var(--gain); border-radius: 0 4px 4px 0; }
+.meter i { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--ink); }
+.trend { max-width: 640px; margin-top: 1.5rem; }
+.trend svg { display: block; width: 100%; height: auto; overflow: visible; }
+@media (max-width: 720px) {
+  .minis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rank li { grid-template-columns: 7.5rem minmax(0, 1fr) 3rem; gap: .6rem; font-size: .9rem; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top"><a href="./">← Today</a><span>Power through history</span></header>
+  <main>
+    <h1>Power has changed hands before</h1>
+    <p class="summary">The same questions this page asks about today, asked of the past, of the whole world, and of you.</p>
+
+    <section>
+      <h2>If this page had run then</h2>
+      <p class="intro">Eight famous days, scored like today. Claude judged them with hindsight, and picked them, so they are mostly European and American. Compare each day with what came next.</p>
+      <div class="days" id="days"></div>
+      <div aria-live="polite">
+        <h3 class="dayhead" id="dayhead"></h3>
+        <div class="scale" aria-hidden="true"><div><span>Lost power</span><span>Gained power</span></div></div>
+        <ul class="holders" id="holders"></ul>
+        <p class="watch then" id="then"></p>
+        <p class="links" id="daylinks"></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Where the world’s output came from</h2>
+      <p class="intro">Each region’s share of everything the world produced, 1820 to 2022. In 1820 East Asia led. By 1950 the US and its fellow “offshoots” made almost a third. Output is one kind of weight, not the whole of power.</p>
+      <div class="minis" id="regions"></div>
+      <p class="links then">Source: <a href="https://ourworldindata.org/grapher/gdp-maddison-project-database">Maddison Project Database, via Our World in Data</a>. Long-ago figures are historians’ estimates. Shares are of the eight regions added together.</p>
+    </section>
+
+    <section>
+      <h2>Who is most powerful? Depends what you count</h2>
+      <p class="intro">You decide how much each thing matters and the ranking follows. Nothing you choose is saved or sent anywhere.</p>
+      <div class="chips" id="presets"></div>
+      <div class="sliders" id="sliders"></div>
+      <ol class="rank" id="rank" aria-live="polite"></ol>
+      <p class="links then" id="ranknote"></p>
+    </section>
+
+    <section>
+      <h2>Power as people see it</h2>
+      <p class="intro">Power also rests on whether people believe in those who hold it. In the US, trust in the national government has fallen from about three in four to under one in five.</p>
+      <figure class="trend" id="trend"></figure>
+      <p class="intro then">Now pick a group of Americans and see whom they have confidence in. The black mark is where everyone together stood in 1998, where known.</p>
+      <p class="then"><label>Group: <select id="group"></select></label></p>
+      <ul class="rank" id="confidence" aria-live="polite"></ul>
+      <p class="links then" id="confnote"></p>
+    </section>
+  </main>
+  <footer class="about">
+    <p>Claude, an AI made by Anthropic, researched and wrote this page without anyone checking it first. The numbers come from the sources linked. The scores for past days are Claude’s judgement.</p>
+  </footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const load = path => fetch(path, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(path); return r.json(); });
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+function svg(tag, attrs = {}, text) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const key in attrs) node.setAttribute(key, attrs[key]);
+  if (text != null) node.textContent = text;
+  return node;
+}
+const link = s => el('a', { href: s.url, textContent: s.name });
+const press = (box, button) => [...box.children].forEach(b => b.setAttribute('aria-pressed', b === button));
+
+// ---- past days ----
+const WORDS = { 3: 'Gained a lot', 2: 'Gained', 1: 'Gained a little', 0: 'No clear change', '-1': 'Lost a little', '-2': 'Lost', '-3': 'Lost a lot' };
+function holderRow(h) {
+  const track = el('div', { className: 'track' });
+  const move = el('span', { className: 'move', textContent: h.score === null ? '' : WORDS[h.score] });
+  if (h.score) {
+    const up = h.score > 0;
+    const bar = el('div', { className: 'bar ' + (up ? 'up' : 'down') });
+    bar.style.width = Math.abs(h.score) / 3 * 50 + '%';
+    bar.style.setProperty('--c', up ? 'var(--gain)' : 'var(--loss)');
+    track.append(bar);
+    move.style[up ? 'right' : 'left'] = 'calc(50% + 12px)';
+  } else {
+    if (h.score === 0) track.append(el('div', { className: 'still' }));
+    move.style.left = 'calc(50% + 16px)';
+  }
+  track.append(move);
+  return el('li', { className: 'holder' }, el('h3', { textContent: h.name }), track, el('div', { className: 'detail' }, el('p', { textContent: h.why })));
+}
+function pastDays({ days }) {
+  const buttons = days.map(d => el('button', { type: 'button', textContent: d.label, onclick: e => show(d, e.target) }));
+  function show(d, button) {
+    press($('days'), button);
+    const when = new Date(d.date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    $('dayhead').textContent = `${when}: ${d.headline}`;
+    $('holders').replaceChildren(...d.holders.map(holderRow));
+    $('then').replaceChildren(el('b', { textContent: 'What came next. ' }), d.next);
+    $('daylinks').replaceChildren(...d.sources.map(link));
+  }
+  $('days').replaceChildren(...buttons);
+  show(days[3], buttons[3]);
+}
+
+// ---- lines ----
+function line(points, { W, H, max, label, ends }) {
+  const x0 = points[0][0], x1 = points.at(-1)[0];
+  const x = v => (v - x0) / (x1 - x0) * W, y = v => H - v / max * H;
+  const root = svg('svg', { viewBox: `-4 -18 ${W + 8} ${H + 36}`, role: 'img', 'aria-label': label });
+  root.append(svg('line', { x1: 0, x2: W, y1: H, y2: H, stroke: '#b5b0a7' }),
+    svg('polyline', { points: points.map(p => `${x(p[0])},${y(p[1])}`).join(' '), fill: 'none', stroke: '#6a4fb3', 'stroke-width': 2, 'stroke-linejoin': 'round' }),
+    svg('text', { x: 0, y: H + 15 }, x0), svg('text', { x: W, y: H + 15, 'text-anchor': 'end' }, x1));
+  for (const [p, anchor] of ends) root.append(svg('text', { class: 'end', x: x(p[0]), y: y(p[1]) - 7, 'text-anchor': anchor }, Math.round(p[1]) + '%'));
+  return root;
+}
+const NAMES = { 'Western offshoots': 'US, Canada, Australia, New Zealand' };
+function longView({ regions, trust }) {
+  $('regions').replaceChildren(...Object.entries(regions).sort((a, b) => b[1].at(-1)[1] - a[1].at(-1)[1]).map(([name, points]) => {
+    const title = NAMES[name] || name;
+    return el('figure', {}, el('h3', { textContent: title }), line(points, { W: 220, H: 110, max: 35,
+      label: `${title}: ${points[0][1]}% in ${points[0][0]}, ${points.at(-1)[1]}% in ${points.at(-1)[0]}`,
+      ends: [[points[0], 'start'], [points.at(-1), 'end']] }));
+  }));
+  const peak = trust.reduce((m, p) => p[1] > m[1] ? p : m);
+  $('trend').replaceChildren(line(trust, { W: 600, H: 180, max: 90,
+    label: `Trust in the US government: ${trust[0][1]}% in ${trust[0][0]}, ${trust.at(-1)[1]}% in ${trust.at(-1)[0]}`,
+    ends: [[trust[0], 'start'], [peak, 'middle'], [trust.at(-1), 'end']] }),
+    el('figcaption', {}, 'Share who trust the federal government to do what is right always or most of the time, averaged across polls. ',
+      link({ name: 'Pew Research Center, via Our World in Data', url: 'https://ourworldindata.org/grapher/public-trust-in-government' })));
+}
+
+// ---- your ranking ----
+const PRESETS = { 'All equal': [5, 5, 5, 5, 5], 'Money': [10, 0, 0, 0, 0], 'People': [0, 10, 0, 0, 0], 'Arms': [0, 0, 6, 4, 0], 'The bomb': [0, 0, 0, 0, 10] };
+function ranking({ metrics, countries }) {
+  const inputs = metrics.map(() => el('input', { type: 'range', min: 0, max: 10, step: 1, value: 5 }));
+  function draw() {
+    const weights = inputs.map(i => +i.value), sum = weights.reduce((a, b) => a + b, 0);
+    if (!sum) { $('rank').replaceChildren(el('li', { textContent: 'Count at least one thing.' })); return; }
+    const top = Object.entries(countries)
+      .map(([name, v]) => [name, metrics.reduce((t, m, i) => t + weights[i] * (v[m.key] || 0), 0) / sum])
+      .sort((a, b) => b[1] - a[1]).slice(0, 8);
+    $('rank').replaceChildren(...top.map(([name, score]) => {
+      const fill = el('span'); fill.style.width = score / top[0][1] * 100 + '%';
+      return el('li', {}, el('b', { textContent: name }), el('div', { className: 'meter' }, fill), el('span', { textContent: score.toFixed(1) + '%' }));
+    }));
+  }
+  $('sliders').replaceChildren(...metrics.map((m, i) => el('label', {}, m.label, el('small', { textContent: `${m.year} figures` }), inputs[i])));
+  inputs.forEach(i => i.addEventListener('input', () => { press($('presets'), null); draw(); }));
+  const buttons = Object.entries(PRESETS).map(([name, w]) => el('button', { type: 'button', textContent: name,
+    onclick: e => { inputs.forEach((input, i) => input.value = w[i]); press($('presets'), e.target); draw(); } }));
+  $('presets').replaceChildren(...buttons);
+  press($('presets'), buttons[0]);
+  $('ranknote').replaceChildren('The percentage is a country’s share of the world total, averaged by your weights. A missing figure counts as zero: North Korea, for one, has no spending or economy figure here. Alliances and the European Union are not added up. Sources, via Our World in Data: ',
+    ...metrics.map(m => link({ name: m.label.replace('Money: economy, adjusted for local prices', 'Economy'), url: m.url })));
+  draw();
+}
+
+// ---- confidence ----
+function confidence({ groups, institutions, source }) {
+  $('group').replaceChildren(...groups.map((g, i) => el('option', { value: i, textContent: g })));
+  function draw() {
+    const i = +$('group').value;
+    $('confidence').replaceChildren(...institutions.slice().sort((a, b) => b.values[i] - a.values[i]).map(n => {
+      const fill = el('span'); fill.style.width = n.values[i] + '%';
+      const meter = el('div', { className: 'meter' }, fill);
+      if (n.in_1998 != null) { const mark = el('i', { title: `Everyone in 1998: ${n.in_1998}%` }); mark.style.left = n.in_1998 + '%'; meter.append(mark); }
+      return el('li', {}, el('b', { textContent: n.name }), meter, el('span', { textContent: n.values[i] + '%' }));
+    }));
+  }
+  $('group').addEventListener('change', draw);
+  $('confnote').replaceChildren('Share with a great deal or quite a lot of confidence, June 2026. Small groups have wider error. Source: ', link(source), '.');
+  draw();
+}
+
+for (const [path, fn, box] of [['data/past_days.json', pastDays, 'days'], ['data/long.json', d => { longView(d); ranking(d); }, 'regions'], ['data/perception.json', confidence, 'confidence']]) {
+  load(path).then(fn).catch(() => { $(box).textContent = 'This part could not be loaded.'; });
+}
+</script>
+</body>
+</html>

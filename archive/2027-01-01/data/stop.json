@@ -1,0 +1,81 @@
+{
+ "about": "What it takes for Congress to stop a president, using the war with Iran. Typed in by hand from the sources named.",
+ "checked": "2027-01-01",
+ "title": "Can Congress stop it?",
+ "intro": "The president started today’s strikes by deciding to. A law telling him to stop has to pass both houses, and if he vetoes it, pass both again with two thirds. Move the sliders: how many vote to stop him?",
+ "chambers": [
+  {
+   "name": "House",
+   "seats": 435,
+   "democrats": 260,
+   "republicans": 175
+  },
+  {
+   "name": "Senate",
+   "seats": 100,
+   "democrats": 56,
+   "republicans": 44
+  }
+ ],
+ "note": "Seats in the Congress sworn in on January 3. Senate Democrats include two independents who sit with them. Assumes everyone votes. A bill to pull forces out gets a fast track in the Senate, so a simple majority is enough there.",
+ "sources": [
+  {
+   "name": "House seats",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890931"
+  },
+  {
+   "name": "Senate seats",
+   "url": "https://en.wikipedia.org/wiki/120th_United_States_Congress"
+  },
+  {
+   "name": "Veto rule",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+  },
+  {
+   "name": "Congressional Research Service on war powers",
+   "url": "https://www.congress.gov/crs_external_products/R/PDF/R42699/R42699.16.pdf"
+  }
+ ],
+ "before": [
+  {
+   "when": "1973",
+   "what": "Congress passed the War Powers Resolution, its rule book for stopping a president, over President Nixon’s veto.",
+   "sources": [
+    {
+     "name": "Congressional Research Service",
+     "url": "https://www.congress.gov/crs_external_products/R/PDF/R42699/R42699.16.pdf"
+    }
+   ]
+  },
+  {
+   "when": "2019",
+   "what": "Both houses voted to end US help for the war in Yemen. The president vetoed it, and the Senate’s 53 to 45 vote fell short of two thirds.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2019/05/02/senate-vote-upholds-trump-veto-of-yemen-resolution/"
+    }
+   ]
+  },
+  {
+   "when": "June 2026",
+   "what": "Both houses told the president to end the Iran war, using a resolution that never goes to him and cannot be enforced as law.",
+   "sources": [
+    {
+     "name": "10News",
+     "url": "https://www.10news.com/us-news/iran-war/senate-passes-war-powers-resolution-rebuking-trumps-intervention-in-iran"
+    }
+   ]
+  },
+  {
+   "when": "The other route",
+   "what": "Money. Congress can refuse to pay. A senator points to 1973, when it cut off funds for President Nixon’s bombing of Cambodia; some Democrats want the same for Iran.",
+   "sources": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/11/19/iran-resolution-blocked-in-first-war-powers-vote-since-midterms"
+    }
+   ]
+  }
+ ]
+}

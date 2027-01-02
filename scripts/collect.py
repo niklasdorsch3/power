@@ -88,7 +88,8 @@ def register(query):
 def president():
     fields = "".join(f"&fields[]={f}" for f in ("title", "signing_date", "publication_date", "subtype", "html_url"))
     recent = register(f".json?per_page=12&order=newest&conditions[type][]=PRESDOCU{fields}")["results"]
-    return {"orders_this_year": yearly_orders()[-1][1], "recent_documents": recent}
+    this_year = datetime.now(ZoneInfo("America/New_York")).year
+    return {"orders_this_year": dict(yearly_orders()).get(this_year, 0), "recent_documents": recent}
 
 
 # ---- the long view -----------------------------------------------------------
@@ -96,7 +97,8 @@ def president():
 def yearly_orders():
     data = register("/facets/yearly?conditions[type][]=PRESDOCU"
                     "&conditions[presidential_document_type][]=executive_order")
-    return sorted([int(v["name"]), v["count"]] for v in data.values())
+    # A new year with nothing published yet would draw as a collapse, so leave it out.
+    return sorted([int(v["name"]), v["count"]] for v in data.values() if v["count"])
 
 
 def fred(series):
@@ -158,13 +160,19 @@ def main():
         (DATA / f"{file}.json").write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n")
 
     latest = out["latest"]
+    # On a holiday or weekend the quotes repeat the last trading day. Don't record that change twice.
+    as_of = latest.get("sp500", {}).get("as_of")
+    traded = bool(as_of) and datetime.fromisoformat(as_of).astimezone(ZoneInfo("America/New_York")).date().isoformat() == day
+    latest["markets_traded"] = traded
+    (DATA / "latest.json").write_text(json.dumps(latest, indent=1, ensure_ascii=False) + "\n")
     columns = {"date": day}
     for source, names in {"companies": ("top10_value_bn", "all_value_bn", "top10_share_pct", "top10_change_bn"),
                           "billionaires": ("total_bn", "change_bn", "count"),
                           "president": ("orders_this_year",), "sp500": ("change_pct",),
                           "world_stocks": ("change_pct",)}.items():
         for name in names:
-            columns[f"{source}_{name}"] = "" if source in failed else latest.get(source, {}).get(name, "")
+            stale = source in failed or ("change" in name and not traded)
+            columns[f"{source}_{name}"] = "" if stale else latest.get(source, {}).get(name, "")
     path = DATA / "daily.csv"
     rows = [r for r in csv.DictReader(path.open())] if path.exists() else []
     rows = [r for r in rows if r["date"] != day] + [columns]

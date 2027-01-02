@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power today</title>
+<meta name="description" content="Who gained power today, who lost it, what it takes to stop a president, and how power has concentrated over time. Updated daily.">
+<meta property="og:title" content="Power today">
+<meta property="og:description" content="Who gained power today, who lost it, and how power has concentrated over time.">
+<meta property="og:url" content="https://niklasdorsch.com/power/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: light; --paper: #faf9f7; --ink: #111; --text: #444; --quiet: #6b6863; --rule: #dedbd5;
+        --gain: #6a4fb3; --loss: #c4681a; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1rem/1.5 'Space Grotesk', system-ui, sans-serif; color: var(--text); background: var(--paper); }
+.page { max-width: 1040px; margin: 0 auto; padding: 1.75rem 1.5rem 4rem; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-color: #b5b0a7; }
+a:hover { color: var(--ink); text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--gain); outline-offset: 3px; }
+.top { text-align: right; display: flex; justify-content: space-between; gap: 1rem; font-size: .95rem; }
+.top a { white-space: nowrap; color: var(--ink); font-weight: 500; text-decoration: none; }
+h1 { font-size: clamp(2.1rem, 6.2vw, 4.2rem); font-weight: 500; line-height: 1.05; letter-spacing: -.03em;
+     color: var(--ink); max-width: 16ch; margin: 3.5rem 0 1.25rem; text-wrap: balance; }
+.summary { font-size: 1.15rem; max-width: 60ch; }
+h2 { font-size: 1.6rem; font-weight: 500; letter-spacing: -.015em; color: var(--ink); margin: 5rem 0 .4rem; }
+.intro { max-width: 62ch; }
+
+/* today: one row per holder of power, moved left or right of the centre line */
+.scale, .holder { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 1.5rem; }
+.scale { margin-top: 3rem; font-size: .9rem; color: var(--quiet); }
+.scale div { grid-column: 2; display: flex; justify-content: space-between; }
+.holders { list-style: none; padding: 0; }
+.holder { padding: 1.1rem 0 1.4rem; border-top: 1px solid var(--rule); }
+.holder h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.3; color: var(--ink); align-self: center; }
+.track { position: relative; height: 2.5rem; }
+.track::before { content: ''; position: absolute; left: 50%; top: -1.1rem; bottom: 0; width: 1px; background: #b5b0a7; }
+.bar { position: absolute; top: 50%; height: 14px; margin-top: -7px; background: var(--c); }
+.bar.up { left: 50%; border-radius: 0 4px 4px 0; }
+.bar.down { right: 50%; border-radius: 4px 0 0 4px; }
+.still { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px; border-radius: 50%;
+         background: var(--paper); border: 2px solid var(--quiet); }
+.move { position: absolute; top: 50%; transform: translateY(-50%); font-weight: 500; font-size: .95rem; color: var(--ink); white-space: nowrap; }
+.detail { grid-column: 2; max-width: 62ch; }
+.detail strong { display: block; font-weight: 600; color: var(--ink); }
+.links { font-size: .9rem; color: var(--quiet); }
+.links a + a { margin-left: .9rem; }
+.watch { border-top: 1px solid var(--rule); padding-top: 1.1rem; max-width: none; }
+.watch b { font-weight: 600; color: var(--ink); }
+
+/* who can say no: one bar per thing others need */
+.chokes { list-style: none; padding: 0; margin-top: 1.5rem; }
+.choke { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 1.5rem; padding: 1.1rem 0 1.25rem; border-top: 1px solid var(--rule); }
+.choke h3 { font-size: 1.05rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+.choke strong { display: block; font-weight: 600; color: var(--ink); }
+.whole { display: flex; gap: 2px; height: 14px; margin: .4rem 0 .45rem; background: #ebe8e2; border-radius: 0 4px 4px 0; }
+.whole span { background: var(--gain); }
+.choke p { font-size: .9rem; color: var(--quiet); }
+.choke p.used { font-size: 1rem; color: var(--text); max-width: 62ch; margin-top: .6rem; }
+.used b { font-weight: 600; color: var(--ink); }
+.choke details { font-size: .95rem; color: var(--text); margin-top: .5rem; }
+.choke summary:hover { color: var(--ink); }
+
+/* elsewhere, outside the five rows */
+.elsewhere { border-top: 1px solid var(--rule); padding-top: 1.1rem; margin-bottom: 1.1rem; }
+.elsewhere ul { padding-left: 1.1rem; max-width: 70ch; } .elsewhere li + li { margin-top: .35rem; }
+.elsewhere h3 { font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: .35rem; }
+
+/* can Congress stop it: one dot per seat */
+button { font: inherit; color: var(--ink); background: transparent; cursor: pointer; }
+.chambers { display: grid; grid-template-columns: 3fr 2fr; gap: 2.5rem; margin-top: 1.5rem; align-items: start; }
+.chamber h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); }
+.chamber input { width: 100%; accent-color: var(--gain); margin: .5rem 0; }
+.seats { display: block; width: 100%; height: auto; }
+.seats circle { fill: #dedbd5; } .seats circle.yes { fill: var(--gain); }
+.chamber p { font-size: .95rem; } .chamber b { font-weight: 600; color: var(--ink); }
+.happened { list-style: none; padding: 0; margin-top: 1.25rem; max-width: 70ch; }
+.happened li { padding: .6rem 0; border-top: 1px solid var(--rule); }
+.happened b { font-weight: 600; color: var(--ink); }
+.reading { margin-top: 1rem; max-width: 62ch; min-height: 3rem; font-size: 1.25rem; font-weight: 500; color: var(--ink); }
+
+/* day by day: one square per holder per day */
+.grid { overflow-x: auto; margin-top: 1.25rem; padding: 4px; }
+.grid table { border-collapse: separate; border-spacing: 4px; }
+.grid th { font-size: .9rem; padding-right: .75rem; white-space: nowrap; color: var(--ink); }
+.grid thead th { color: var(--quiet); text-align: center; padding: 0; }
+.grid td { padding: 0; }
+.cell { width: 3.4rem; height: 2.75rem; border: 1px solid var(--rule); border-radius: 4px; font-weight: 600; font-size: .95rem; }
+.cell[aria-pressed="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
+.picked { margin-top: .75rem; max-width: 62ch; min-height: 7rem; }
+.picked b { font-weight: 600; color: var(--ink); }
+
+/* the long view */
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 3rem; margin-top: 2.25rem; }
+figure h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+figure p { font-size: .95rem; margin-top: .15rem; }
+.plot { position: relative; margin-top: .75rem; }
+.plot svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+svg text { font: 400 13px 'Space Grotesk', system-ui, sans-serif; fill: var(--quiet); }
+svg text.end { font-weight: 600; fill: var(--ink); }
+.tip { position: absolute; top: 0; pointer-events: none; background: var(--ink); color: #fff; font-size: .85rem;
+       line-height: 1.35; padding: .3rem .55rem; border-radius: 4px; white-space: nowrap; transform: translateX(-50%); }
+figcaption { font-size: .85rem; color: var(--quiet); margin-top: .5rem; }
+details { margin-top: .3rem; font-size: .85rem; color: var(--quiet); }
+summary { cursor: pointer; }
+.table { max-height: 14rem; overflow: auto; margin-top: .4rem; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+td, th { text-align: left; font-weight: 400; padding: .1rem 1.5rem .1rem 0; }
+
+.then { margin-top: 2.5rem; }
+.about { margin-top: 5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; font-size: .95rem; }
+.about p { max-width: 66ch; } .about p + p { margin-top: .7rem; }
+
+@media (max-width: 720px) {
+  .page { padding-inline: 1.15rem; }
+  h1 { margin-top: 2.5rem; }
+  .scale, .holder, .choke, .chambers { grid-template-columns: minmax(0, 1fr); }
+  .grid th { white-space: normal; font-size: .8rem; max-width: 7rem; }
+  .cell { width: 2.75rem; }
+  .scale div, .detail { grid-column: 1; }
+  .choke h3 { margin-bottom: .35rem; }
+  .track::before { top: 0; }
+  .charts { grid-template-columns: minmax(0, 1fr); }
+  h2 { margin-top: 3.75rem; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top"><a href="https://niklasdorsch.com/power/archive/">Earlier versions</a><time id="date"></time></header>
+  <main>
+    <h1 id="headline">Power today</h1>
+    <p class="summary" id="summary">Loading today’s edition…</p>
+
+    <section aria-label="Who gained and lost power today">
+      <div class="scale" aria-hidden="true"><div><span>Lost power</span><span>Gained power</span></div></div>
+      <ul class="holders" id="holders"></ul>
+      <div class="elsewhere" id="elsewhere" hidden><h3>Elsewhere, not scored</h3><ul></ul></div>
+      <p class="watch" id="watch" hidden></p>
+    </section>
+
+    <section id="stop-section" hidden>
+      <h2 id="stop-title"></h2>
+      <p class="intro" id="stop-intro"></p>
+      <div class="chambers" id="chambers"></div>
+      <p class="reading" id="verdict" aria-live="polite"></p>
+      <ul class="happened" id="before"></ul>
+      <p class="intro links" id="stop-note"></p>
+    </section>
+
+    <section id="choke-section" hidden>
+      <h2>Who can say no</h2>
+      <p class="intro">Power is also holding something others can’t easily do without. The scholars Henry Farrell and Abraham Newman call these <a href="https://www.wilsonquarterly.com/quarterly/who-writes-the-rules/panopticons-and-chokepoints/">chokepoints</a>: whoever controls one can shut others out. Open any one to see a time someone did, and who made the call. It is not always the holder.</p>
+      <ul class="chokes" id="chokes"></ul>
+      <p class="intro links">These are chosen examples, not a count of every time. Amazon and Google have invested in Anthropic, which makes Claude.</p>
+    </section>
+
+    <section>
+      <h2>How power has concentrated</h2>
+      <p class="intro">One day rarely changes much. These are the slow shifts behind it.</p>
+      <div class="charts" id="charts"></div>
+      <p class="intro then"><a href="history.html">Power through history</a>: famous days scored like today, two centuries of who made what, and your own ranking of powerful countries.</p>
+    </section>
+
+    <section id="past-section" hidden>
+      <h2>Day by day</h2>
+      <p class="intro">Each square is one day’s judgement, from −3 to +3. Tap one to read why. The record is short so far.</p>
+      <div class="grid" id="grid"></div>
+      <p class="picked" id="picked" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer class="about">
+    <p>Claude, an AI made by Anthropic, researches and writes this page every day without anyone checking it first. The amounts are measured. The length of each bar is Claude’s judgement, from three steps down to three steps up. Anthropic can be among the ten companies counted here.</p>
+    <p>A company’s value on the stock market is only a rough sign of its power, but it is one that changes daily. <a href="https://github.com/niklasdorsch3/power">Data and code</a></p>
+    <p>The page changes as Claude learns more about power. <a href="https://github.com/niklasdorsch3/power/blob/main/LEARNED.md">What it has learned so far</a></p>
+  </footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const load = path => fetch(path, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(path); return r.json(); });
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+function svg(tag, attrs = {}, text) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const key in attrs) node.setAttribute(key, attrs[key]);
+  if (text != null) node.textContent = text;
+  return node;
+}
+const longDate = iso => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+
+const links = list => el('span', { className: 'links' }, ...(list || [])
+  .filter(s => /^https:\/\//.test(s.url)).map(s => el('a', { href: s.url, textContent: s.name })));
+
+// ---- can Congress stop it ----
+function showStop(d) {
+  const state = d.chambers.map(c => ({ ...c, yes: c.democrats, half: Math.floor(c.seats / 2) + 1, over: Math.ceil(c.seats * 2 / 3) }));
+  const verdict = () => {
+    const short = key => state.filter(c => c.yes < c[key]);
+    const need = key => short(key).map(c => `${c[key] - c.yes} more in the ${c.name}`).join(' and ');
+    $('verdict').textContent = short('half').length ? `It fails. It needs ${need('half')} to pass.`
+      : short('over').length ? `It passes, and the president can veto it. Overriding him needs ${need('over')}.`
+      : 'It becomes law even if he vetoes it.';
+  };
+  const chamber = c => {
+    const rows = c.seats > 200 ? 15 : 5, cols = Math.ceil(c.seats / rows);
+    const grid = svg('svg', { class: 'seats', viewBox: `0 0 ${cols * 10} ${rows * 10}`, 'aria-hidden': 'true' });
+    const dots = Array.from({ length: c.seats }, (_, i) => svg('circle', { cx: Math.floor(i / rows) * 10 + 5, cy: i % rows * 10 + 5, r: 3.8 }));
+    grid.append(...dots);
+    const label = el('p');
+    const slider = el('input', { type: 'range', min: 0, max: c.seats, value: c.yes });
+    slider.setAttribute('aria-label', `${c.name}: votes to stop the president`);
+    const draw = () => {
+      c.yes = Number(slider.value);
+      dots.forEach((dot, i) => dot.classList.toggle('yes', i < c.yes));
+      const gap = c.yes - c.democrats;
+      const who = gap > 0 ? `every Democrat and ${gap} Republican${gap > 1 ? 's' : ''}` : gap < 0 ? `${c.yes} of ${c.democrats} Democrats, no Republicans` : 'every Democrat, no Republicans';
+      label.replaceChildren(el('b', { textContent: `${c.yes} yes: ` }), `${who}. ${c.half} passes it, ${c.over} beats a veto.`);
+      slider.setAttribute('aria-valuetext', `${c.yes} of ${c.seats}`);
+      verdict();
+    };
+    slider.oninput = draw;
+    const node = el('div', { className: 'chamber' }, el('h3', { textContent: c.name }), slider, grid, label);
+    return { node, draw };
+  };
+  $('stop-title').textContent = d.title;
+  $('stop-intro').textContent = d.intro;
+  const built = state.map(chamber);
+  $('chambers').replaceChildren(...built.map(b => b.node));
+  built.forEach(b => b.draw());
+  $('before').replaceChildren(...d.before.map(x => el('li', {}, el('b', { textContent: `${x.when}. ` }), `${x.what} `, links(x.sources))));
+  $('stop-note').replaceChildren(`${d.note} `, links(d.sources));
+  $('stop-section').hidden = false;
+}
+
+// ---- day by day ----
+const signed = n => n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0';
+const shortDate = iso => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+function showGrid(editions) {
+  const pick = (e, h, button) => {
+    $('grid').querySelectorAll('.cell').forEach(c => c.setAttribute('aria-pressed', c === button));
+    $('picked').replaceChildren(el('b', { textContent: `${h.name}, ${shortDate(e.date)}: ${WORDS[h.score].toLowerCase()}. ` }),
+      `${h.figure}. ${h.why} `, links(h.sources));
+  };
+  const cell = (e, name) => {
+    const h = e.holders.find(x => x.name === name);
+    if (!h) return el('td');
+    const button = el('button', { type: 'button', className: 'cell', textContent: signed(h.score), ariaPressed: 'false' });
+    button.setAttribute('aria-label', `${name}, ${shortDate(e.date)}: ${WORDS[h.score]}`);
+    if (h.score) {
+      // Deeper colour for a bigger step.
+      const colour = h.score > 0 ? '106,79,179' : '196,104,26';
+      button.style.background = `rgba(${colour},${[.22, .6, 1][Math.abs(h.score) - 1]})`;
+      if (Math.abs(h.score) > 1) button.style.color = '#fff';
+    }
+    button.onclick = () => pick(e, h, button);
+    return el('td', {}, button);
+  };
+  const names = editions.at(-1).holders.map(h => h.name);
+  $('grid').replaceChildren(el('table', {},
+    el('thead', {}, el('tr', {}, el('td'), ...editions.map(e => el('th', { scope: 'col', textContent: shortDate(e.date) })))),
+    el('tbody', {}, ...names.map(n => el('tr', {}, el('th', { scope: 'row', textContent: n }), ...editions.map(e => cell(e, n)))))));
+  $('picked').textContent = '';
+  $('past-section').hidden = false;
+}
+
+// ---- today ----
+const STEPS = 3;
+const WORDS = { 3: 'Gained a lot', 2: 'Gained', 1: 'Gained a little', 0: 'No clear change', '-1': 'Lost a little', '-2': 'Lost', '-3': 'Lost a lot' };
+
+function holderRow(h) {
+  const width = Math.abs(h.score) / STEPS * 50;
+  const track = el('div', { className: 'track' });
+  const move = el('span', { className: 'move', textContent: WORDS[h.score] });
+  if (h.score) {
+    const up = h.score > 0;
+    const bar = el('div', { className: 'bar ' + (up ? 'up' : 'down') });
+    bar.style.width = width + '%';
+    bar.style.setProperty('--c', up ? 'var(--gain)' : 'var(--loss)');
+    track.append(bar);
+    // The words sit across the centre line from the bar, so they always fit.
+    move.style[up ? 'right' : 'left'] = 'calc(50% + 12px)';
+  } else {
+    track.append(el('div', { className: 'still' }));
+    move.style.left = 'calc(50% + 16px)';
+  }
+  track.append(move);
+  return el('li', { className: 'holder' }, el('h3', { textContent: h.name }), track,
+    el('div', { className: 'detail' }, el('strong', { textContent: h.figure }), el('p', { textContent: h.why }), el('p', {}, links(h.sources))));
+}
+
+function showEdition(edition) {
+  $('date').textContent = longDate(edition.date);
+  $('date').dateTime = edition.date;
+  $('headline').textContent = edition.headline;
+  $('summary').textContent = edition.summary;
+  $('holders').replaceChildren(...edition.holders.slice().sort((a, b) => b.score - a.score).map(holderRow));
+  if (edition.elsewhere?.length) {
+    $('elsewhere').querySelector('ul').replaceChildren(...edition.elsewhere.map(e => el('li', {}, e.text + ' ', links(e.sources))));
+    $('elsewhere').hidden = false;
+  }
+  if (edition.watch) {
+    $('watch').replaceChildren(el('b', { textContent: 'Coming up. ' }), edition.watch);
+    $('watch').hidden = false;
+  }
+}
+
+// ---- who can say no ----
+function chokeRow(c) {
+  const total = c.parts.reduce((sum, p) => sum + p.share, 0);
+  const names = c.parts.length > 1 ? c.parts.map(p => `${p.name} ${p.share}%`).join(', ') : c.parts[0].name;
+  const change = total > c.before ? 'up from' : total < c.before ? 'down from' : 'the same as';
+  const bar = el('div', { className: 'whole', role: 'img' });
+  bar.setAttribute('aria-label', `${total}% of 100%`);
+  for (const p of c.parts) {
+    const part = el('span', { title: `${p.name}: ${p.share}%` });
+    part.style.width = p.share + '%';
+    bar.append(part);
+  }
+  const linkList = list => el('span', { className: 'links' }, ...list.map(s => el('a', { href: s.url, textContent: s.name })));
+  const u = c.used;
+  const used = u ? [el('details', {}, el('summary', { textContent: `Used, ${u.when}` }), el('p', { className: 'used' }, `${u.what} `,
+    el('b', { textContent: 'Who decided: ' }), `${u.decided_by}. `, linkList(u.sources)))] : [];
+  return el('li', { className: 'choke' }, el('h3', { textContent: c.thing }), el('div', {},
+    el('strong', { textContent: `${names}${c.parts.length > 1 ? ': together ' : ': '}${total}%, ${change} ${c.before}% ${c.before_label}` }),
+    bar, el('p', {}, c.measure + '. ', linkList(c.sources)), ...used));
+}
+
+// ---- the long view ----
+const W = 460, H = 220, LEFT = 38, RIGHT = 12, TOP = 14, BOTTOM = 26;
+function ticks(max) {
+  const step = [1, 2, 5, 10, 20, 25, 50, 100].find(s => max / s <= 4.5);
+  return Array.from({ length: Math.floor(max / step) + 1 }, (_, i) => i * step);
+}
+
+function chart({ title, text, source, series, unit = '%', kind = 'line', max, note = '' }) {
+  const all = series.flatMap(s => s.points);
+  const x0 = Math.min(...all.map(p => p[0])), x1 = Math.max(...all.map(p => p[0]));
+  const pad = kind === 'bar' ? 0.6 : 0;
+  const x = v => LEFT + (v - x0 + pad) / (x1 - x0 + 2 * pad) * (W - LEFT - RIGHT);
+  const y = v => H - BOTTOM - v / max * (H - TOP - BOTTOM);
+  const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `${title}. ${text}` });
+  for (const t of ticks(max)) {
+    root.append(svg('line', { x1: LEFT, x2: W - RIGHT, y1: y(t), y2: y(t), stroke: t ? '#e9e6e0' : '#b5b0a7' }),
+      svg('text', { x: LEFT - 8, y: y(t) + 4, 'text-anchor': 'end' }, t + unit));
+  }
+  root.append(svg('text', { x: x(x0), y: H - 6, 'text-anchor': kind === 'bar' ? 'middle' : 'start' }, Math.floor(x0)),
+    svg('text', { x: x(x1), y: H - 6, 'text-anchor': kind === 'bar' ? 'middle' : 'end' }, Math.floor(x1)));
+
+  for (const s of series) {
+    const last = s.points.at(-1);
+    if (kind === 'bar') {
+      const w = (W - LEFT - RIGHT) / s.points.length - 2;
+      for (const [a, b] of s.points) root.append(svg('path', { fill: s.color,
+        d: `M${x(a) - w / 2},${y(0)}V${y(b) + 3}q0,-3 3,-3h${w - 6}q3,0 3,3V${y(0)}z` }));
+      const top = s.points.reduce((m, p) => p[1] > m[1] ? p : m);
+      root.append(svg('text', { class: 'end', x: x(top[0]) - w / 2 - 6, y: y(top[1]) + 11, 'text-anchor': 'end' }, `${top[1]} in ${top[0]}`));
+      continue;
+    }
+    root.append(svg('polyline', { points: s.points.map(p => `${x(p[0])},${y(p[1])}`).join(' '), fill: 'none', stroke: s.color,
+      'stroke-width': 2, 'stroke-linejoin': 'round', ...(kind === 'dots' ? { 'stroke-dasharray': '2 5' } : {}) }));
+    for (const p of kind === 'dots' ? s.points : [last])
+      root.append(svg('circle', { cx: x(p[0]), cy: y(p[1]), r: 4.5, fill: s.color, stroke: '#faf9f7', 'stroke-width': 2 }));
+    root.append(svg('text', { class: 'end', x: x(last[0]), y: y(last[1]) - 12, 'text-anchor': 'end' },
+      `${s.name ? s.name + ' ' : ''}${Math.round(last[1] * 10) / 10}${unit}`));
+  }
+
+  const tip = el('div', { className: 'tip', hidden: true });
+  const guide = svg('line', { y1: TOP, y2: H - BOTTOM, stroke: '#111', 'stroke-opacity': .35, visibility: 'hidden' });
+  root.append(guide);
+  const plot = el('div', { className: 'plot' }, root, tip);
+  plot.addEventListener('pointermove', event => {
+    const box = root.getBoundingClientRect();
+    const px = (event.clientX - box.left) / box.width * W;
+    const near = points => points.reduce((m, p) => Math.abs(x(p[0]) - px) < Math.abs(x(m[0]) - px) ? p : m);
+    const at = near(series[0].points);
+    guide.setAttribute('x1', x(at[0])); guide.setAttribute('x2', x(at[0])); guide.setAttribute('visibility', 'visible');
+    tip.textContent = Math.floor(at[0]) + ': ' + series.map(s => `${s.name ? s.name + ' ' : ''}${near(s.points)[1]}${unit}`).join(', ');
+    tip.hidden = false;
+    const half = tip.offsetWidth / 2;
+    tip.style.left = Math.max(half, Math.min(box.width - half, x(at[0]) / W * box.width)) + 'px';
+  });
+  plot.addEventListener('pointerleave', () => { tip.hidden = true; guide.setAttribute('visibility', 'hidden'); });
+
+  // The same numbers as a table, one row per year.
+  const rows = new Map();
+  series.forEach((s, i) => s.points.forEach(([a, b]) => {
+    const year = Math.floor(a);
+    if (!rows.has(year)) rows.set(year, []);
+    rows.get(year)[i] = b + unit;
+  }));
+  const table = el('table', {}, el('tr', {}, el('th', { textContent: 'Year' }), ...series.map(s => el('th', { textContent: s.name || 'Value' }))),
+    ...[...rows].reverse().map(([year, values]) => el('tr', {}, el('td', { textContent: year }), ...series.map((_, i) => el('td', { textContent: values[i] ?? '' })))));
+  return el('figure', {}, el('h3', { textContent: title }), el('p', { textContent: text }), plot,
+    el('figcaption', { textContent: `Source: ${source}. ${note}` }),
+    el('details', {}, el('summary', { textContent: 'Show the numbers' }), el('div', { className: 'table' }, table)));
+}
+
+function longView(h, top10) {
+  const gain = '#6a4fb3', loss = '#c4681a';
+  const first = p => p[0], last = p => p.at(-1);
+  const round = v => Math.round(v);
+  const out = [];
+  out.push(chart({ title: 'A few companies dominate the stock market', kind: 'dots', max: 50, series: [{ points: top10.points, color: gain }],
+    text: 'Share of the S&P 500 held by its ten largest companies.', source: 'RBC Wealth Management, Fortune', note: 'Known years only; the dotted line just joins them.' }));
+  if (h.top1_wealth && h.bottom50_wealth) out.push(chart({ title: 'The richest 1% own more, the poorer half less', max: 40,
+    series: [{ name: 'Richest 1%', points: h.top1_wealth, color: gain }, { name: 'Poorer half', points: h.bottom50_wealth, color: loss }],
+    text: `Share of US household wealth. The top 1% went from ${round(first(h.top1_wealth)[1])}% to ${round(last(h.top1_wealth)[1])}%.`, source: 'Federal Reserve' }));
+  if (h.executive_orders) out.push(chart({ title: '2025 broke the pattern for executive orders', kind: 'bar', unit: '', max: 250, series: [{ points: h.executive_orders, color: gain }],
+    text: 'Executive orders published each year in the US.', source: 'Federal Register', note: 'The latest year may still be running.' }));
+  if (h.wages_share) out.push(chart({ title: 'Less of US income is paid as wages', max: 60, series: [{ points: h.wages_share, color: loss }],
+    text: 'Wages and salaries as a share of all US income.', source: 'US Bureau of Economic Analysis' }));
+  if (h.autocracies) out.push(chart({ title: 'Most people live under autocracy again', max: 100, series: [{ points: h.autocracies, color: gain }],
+    text: 'Share of the world’s people living in an autocracy, with or without elections.', source: 'V-Dem, Our World in Data' }));
+  $('charts').replaceChildren(...out);
+}
+
+(async () => {
+  try {
+    const dates = (await load('editions/index.json')).sort().reverse();
+    showEdition(await load(`editions/${dates[0]}.json`));
+    const recent = await Promise.all(dates.slice(0, 14).reverse().map(d => load(`editions/${d}.json`).catch(() => null)));
+    if (recent.filter(Boolean).length > 1) showGrid(recent.filter(Boolean));
+  } catch { $('summary').textContent = 'Today’s edition could not be loaded. Please try again in a few minutes.'; }
+  try { showStop(await load('data/stop.json')); }
+  catch { /* the rest of the page stands without it */ }
+  try {
+    $('chokes').replaceChildren(...(await load('data/chokepoints.json')).items.map(chokeRow));
+    $('choke-section').hidden = false;
+  } catch { /* the rest of the page stands without it */ }
+  try { longView(await load('data/history.json'), await load('data/top10_history.json')); }
+  catch { $('charts').textContent = 'The charts could not be loaded.'; }
+})();
+</script>
+</body>
+</html>

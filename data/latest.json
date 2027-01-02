@@ -1,11 +1,11 @@
 {
  "companies": {
-  "top10_value_bn": 27278.1,
-  "all_value_bn": 145634.1,
-  "top10_share_pct": 18.73,
+  "top10_value_bn": 27280.2,
+  "all_value_bn": 145799.1,
+  "top10_share_pct": 18.71,
   "count": 11084,
-  "top10_change_bn": -294.1,
-  "top10_change_pct": -1.07,
+  "top10_change_bn": -271.5,
+  "top10_change_pct": -0.99,
   "priced": 10,
   "top10": [
    {
@@ -81,76 +81,76 @@
     "change_bn": -5.2
    },
    {
-    "name": "TSMC",
-    "symbol": "TSM",
-    "value_bn": 1758.7,
-    "country": "Taiwan",
-    "change_pct": -0.67,
-    "change_bn": -11.9
+    "name": "Saudi Aramco",
+    "symbol": "2222.SR",
+    "value_bn": 1760.8,
+    "country": "Saudi Arabia",
+    "change_pct": 0.61,
+    "change_bn": 10.7
    }
   ]
  },
  "billionaires": {
-  "count": 3323,
-  "total_bn": 19945.0,
-  "change_bn": -16.1,
-  "top10_bn": 2830.2,
-  "top10_change_bn": -1.6,
+  "count": 3334,
+  "total_bn": 19939.3,
+  "change_bn": -0.4,
+  "top10_bn": 2829.6,
+  "top10_change_bn": 0.0,
   "top10": [
    {
     "name": "Elon Musk",
     "worth_bn": 953.2,
-    "change_bn": 7.8
+    "change_bn": -0.0
    },
    {
     "name": "Jeff Bezos",
     "worth_bn": 387.3,
-    "change_bn": -1.6
+    "change_bn": 0.0
    },
    {
     "name": "Mark Zuckerberg",
     "worth_bn": 241.2,
-    "change_bn": -0.7
+    "change_bn": -0.0
    },
    {
     "name": "Larry Page",
     "worth_bn": 233.1,
-    "change_bn": -0.6
+    "change_bn": 0.0
    },
    {
     "name": "Sergey Brin",
     "worth_bn": 214.6,
-    "change_bn": -0.5
+    "change_bn": 0.0
    },
    {
     "name": "Michael Dell",
     "worth_bn": 212.7,
-    "change_bn": -1.7
+    "change_bn": -0.0
    },
    {
     "name": "Larry Ellison",
     "worth_bn": 150.9,
-    "change_bn": -2.5
+    "change_bn": 0.0
    },
    {
     "name": "Rob Walton & family",
     "worth_bn": 146.1,
-    "change_bn": -0.1
-   },
-   {
-    "name": "Amancio Ortega",
-    "worth_bn": 145.7,
-    "change_bn": -0.6
+    "change_bn": 0.0
    },
    {
     "name": "Steve Ballmer",
     "worth_bn": 145.4,
-    "change_bn": -1.2
+    "change_bn": 0.0
+   },
+   {
+    "name": "Amancio Ortega",
+    "worth_bn": 145.1,
+    "change_bn": 0.0
    }
   ]
  },
  "president": {
-  "orders_this_year": 74,
+  "orders_this_year": 0,
   "recent_documents": [
    {
     "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
@@ -250,7 +250,8 @@
   "change_pct": -0.54,
   "as_of": "2026-12-31T21:00:00+00:00"
  },
- "date": "2026-12-31",
- "collected_at": "2027-01-01T02:06:39+00:00",
- "failed": {}
+ "date": "2027-01-01",
+ "collected_at": "2027-01-02T00:05:47+00:00",
+ "failed": {},
+ "markets_traded": false
 }
